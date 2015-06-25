@@ -5,5 +5,6 @@ Para aprender a manejar el módulo draft de Freecad, he practicado con los [5 s�
 
 ## Fotos
 ## Autor
+[Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 ## Licencia
 
