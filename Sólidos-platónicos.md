@@ -2,6 +2,10 @@
 
 ## Introducción
 Para aprender a manejar el **módulo draft** de [Freecad](http://www.freecadweb.org/), he practicado con los [5 sólidos platónicos](https://en.wikipedia.org/?title=Platonic_solid). Nunca antes los había tenido en la mano, físicamente :-)  Molan mucho 
+## Descargas
+| Fichero       | Descripción |
+| ------------- |:-------------:|
+| Hola      | adios | 
 
 ## Fotos
 ## Autor
