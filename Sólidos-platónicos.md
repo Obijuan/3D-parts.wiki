@@ -37,6 +37,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 
 ## Enlaces
 * [Freecad](http://www.freecadweb.org/)
+* [Youmagine](https://www.youmagine.com/designs/platonic-solids-f2fc3f5f-3384-4805-9a14-aec9506ca128)
 
 ## Noticias
 * **26/Junio/2015**: Publicada esta wiki
