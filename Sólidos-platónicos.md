@@ -22,6 +22,12 @@ Para aprender a manejar el **módulo draft** de [Freecad](http://www.freecadweb.
 | [platonic-solid-printing-plate.stl](https://github.com/Obijuan/3D-parts/raw/master/platonic-solid/stl/platonic-solid-printing-plate.stl) | Plato para imprimir todas las piezas
 
 ## Fotos
+
+|           |           |
+|------------|----------|
+| [[https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-1.png|width=300px]]           |[[https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-3.png|width=300px]]   | 
+| [[https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-2.png|width=300px]]           |[[https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-7.png|width=300px]]   | 
+
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 ## Licencia
