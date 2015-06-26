@@ -36,4 +36,7 @@ Para aprender a manejar el **módulo draft** de [Freecad](http://www.freecadweb.
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
+* [Freecad](http://www.freecadweb.org/)
+
 ## Noticias
+* **26/Junio/2015**: Publicada esta wiki
