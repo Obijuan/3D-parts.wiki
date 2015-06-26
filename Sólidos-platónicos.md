@@ -11,8 +11,15 @@ Para aprender a manejar el **módulo draft** de [Freecad](http://www.freecadweb.
 
 ## Descargas
 | Fichero       | Descripción |
-| ------------- |:-------------:|
-| Hola      | adios | 
+| ------------- |-------------|
+| [platonic-solids.fcstd](https://github.com/Obijuan/3D-parts/raw/master/platonic-solid/platonic-solids.fcstd)| Fichero fuente en Freecad  | 
+| [platonic-solids.step](https://github.com/Obijuan/3D-parts/raw/master/platonic-solid/step/platonic-solids.step) | Sólidos en STEP
+| [tetrahedron.stl](https://github.com/Obijuan/3D-parts/raw/master/platonic-solid/stl/tetrahedron.stl) | Tetraedro (STL)
+| [cube.stl](https://github.com/Obijuan/3D-parts/raw/master/platonic-solid/stl/cube.stl) | Cubo (STL)
+| [octahedron.stl](https://github.com/Obijuan/3D-parts/raw/master/platonic-solid/stl/octahedron.stl) | Octaedro (stl)
+| [dodecahedron.stl](https://github.com/Obijuan/3D-parts/raw/master/platonic-solid/stl/dodecahedron.stl) | Dodecaedro (stl)
+| [icosahedron.stl](https://github.com/Obijuan/3D-parts/raw/master/platonic-solid/stl/icosahedron.stl) | Icosaedro (stl)
+| [platonic-solid-printing-plate.stl](https://github.com/Obijuan/3D-parts/raw/master/platonic-solid/stl/platonic-solid-printing-plate.stl) | Plato para imprimir todas las piezas
 
 ## Fotos
 ## Autor
@@ -21,3 +28,6 @@ Para aprender a manejar el **módulo draft** de [Freecad](http://www.freecadweb.
 <img src="https://github.com/Obijuan/3D-parts/raw/master/platonic-solid/images/bq-logo-cc-sa-small-150px.png">
 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Enlaces
+## Noticias
