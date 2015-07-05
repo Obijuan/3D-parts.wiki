@@ -17,7 +17,7 @@ Mini rampa para canicas. ¡Disfruta lanzando canicas! :-)
 
 ## Fotos
 
-| [Album de fotos en G+]()          |           |
+| [Album de fotos en G+](https://plus.google.com/u/0/photos/109138697406392447933/albums/6168129085596464817)          |           |
 |------------|----------|
 | [[|width=300px]]           |[[|width=300px]]   | 
 | [[|width=300px]]           |[[|width=300px]]   | 
