@@ -1,4 +1,4 @@
-<img src="" 
+<img src="https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/images/slide-marbles-3.png" 
 width="400" align="center">
 
 ## Repositorio
@@ -11,16 +11,15 @@ Mini rampa para canicas. ¡Disfruta lanzando canicas! :-)
 ## Descargas
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []()| Fichero fuente en Freecad  | 
-| []() | Rampa en STEP
-| [) | Rampa (STL)
+| [mini-slide-for-marbles.fcstd ](https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/mini-slide-for-marbles.fcstd)| Fichero fuente en Freecad  | 
+| [mini-slide-marble.step](https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/step/mini-slide-marble.step) | Rampa en STEP
+| [mini-slide-marble.stl](https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/stl/mini-slide-marble.stl ) | Rampa (STL)
 
 ## Fotos
 
 | [Album de fotos en G+](https://plus.google.com/u/0/photos/109138697406392447933/albums/6168129085596464817)          |           |
 |------------|----------|
-| [[|width=300px]]           |[[|width=300px]]   | 
-| [[|width=300px]]           |[[|width=300px]]   | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/images/slide-marbles-1.png|width=300px]]           |[[https://github.com/Obijuan/3D-parts/blob/master/mini-slide-for-marbles/images/slide-marbles-2.png|width=300px]]   | 
 
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
@@ -34,4 +33,4 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Youmagine]()
 
 ## Noticias
-* **5/Julio/2015**: Publicada esta wiki
+* **6/Julio/2015**: Publicada esta wiki
