@@ -22,8 +22,8 @@ Mini rampa para canicas. ¡Disfruta lanzando canicas! :-)
 | [[https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/images/slide-marbles-1.png|width=300px]]           |[[https://github.com/Obijuan/3D-parts/blob/master/mini-slide-for-marbles/images/slide-marbles-2.png|width=300px]]   | 
 
 ## Video
+[![Click to see the youtube video](http://img.youtube.com/vi/gLgVqYa04u4/0.jpg)](https://www.youtube.com/watch?v=gLgVqYa04u4)
 
-[Youtube video](https://www.youtube.com/watch?v=gLgVqYa04u4)
 
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
