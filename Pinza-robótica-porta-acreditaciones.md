@@ -2,28 +2,23 @@
 
 ## Repositorio
 
-[Github repo](https://github.com/Obijuan/3D-parts/tree/master/mini-slide-for-marbles)
+[Github repo](https://github.com/Obijuan/Generic-3D-designs/tree/master/bq-id-card-holders/robot-claw-holder)
 
 ## Introducción
-Mini rampa para canicas. ¡Disfruta lanzando canicas! :-)
+Pinza robótica modificada para llevar las acreditaciones
 
 ## Descargas
 | Fichero       | Descripción |
 | ------------- |-------------|
-| [mini-slide-for-marbles.fcstd ](https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/mini-slide-for-marbles.fcstd)| Fichero fuente en Freecad  | 
-| [mini-slide-marble.step](https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/step/mini-slide-marble.step) | Rampa en STEP
-| [mini-slide-marble.stl](https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/stl/mini-slide-marble.stl ) | Rampa (STL)
+| [ ](  | Fichero fuente (en FreeCAD)
+| [mini-slide-marble.step]() | Rampa en STEP
+| [mini-slide-marble.stl]() | Rampa (STL)
 
 ## Fotos
 
-| [Album de fotos en G+](https://plus.google.com/u/0/photos/109138697406392447933/albums/6168129085596464817)          |           |
+| [Album de fotos en G+]()          |           |
 |------------|----------|
 | [[https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/images/slide-marbles-1.png|width=300px]]           |[[https://github.com/Obijuan/3D-parts/blob/master/mini-slide-for-marbles/images/slide-marbles-2.png|width=300px]]   | 
-
-## Video
-Youtube video:
-
-[![Click to see the youtube video](http://img.youtube.com/vi/gLgVqYa04u4/0.jpg)](https://www.youtube.com/watch?v=gLgVqYa04u4)
 
 
 ## Autor
@@ -34,8 +29,9 @@ Youtube video:
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
+* [Pinza en Youmagine](https://www.youmagine.com/designs/robot-claw-id-badge-holder)
 * [Freecad](http://www.freecadweb.org/)
-* [Slide for marbles in Youmagine](https://www.youmagine.com/designs/mini-slide-for-marbles)
+
 
 ## Noticias
-* **6/Julio/2015**: Publicada esta wiki
+* **3/Dic/2015**: Añadida la pieza a esta wiki
