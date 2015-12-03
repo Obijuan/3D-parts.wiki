@@ -1,8 +1,7 @@
 ## Mis diseños imprimibles en 3D
 | [Pinza Robótica porta acreditaciones](https://github.com/bqlabs/Generic-3D-designs/tree/master/bq-id-card-holders/robot-claw-holder)       |    |    
 |------------|----------|
-|[[https://github.com/bqlabs/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-id-holder-image-2.png|width=300px]]
-| 
+|[[https://github.com/bqlabs/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-id-holder-image-2.png|width=300px]] | 
 
 | [Rampa para canicas](https://github.com/Obijuan/3D-parts/wiki/Rampa-para-Canicas)       |   [Sólidos platónicos](https://github.com/Obijuan/3D-parts/wiki/S%C3%B3lidos-plat%C3%B3nicos)        |    
 |------------|----------|
