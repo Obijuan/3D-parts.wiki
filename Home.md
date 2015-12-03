@@ -1,5 +1,5 @@
 ## Mis diseños imprimibles en 3D
-| [Pinza Robótica porta acreditaciones](https://github.com/bqlabs/Generic-3D-designs/tree/master/bq-id-card-holders/robot-claw-holder)       |    |    
+| [Pinza Robótica porta acreditaciones](https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones)       |    |    
 |------------|----------|
 |[[https://github.com/bqlabs/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-id-holder-image-2.png|width=300px]] | 
 
