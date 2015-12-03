@@ -18,7 +18,7 @@ Pinza robótica modificada para llevar las acreditaciones
 
 | [Album de fotos en G+]()          |           |
 |------------|----------|
-| [[https://github.com/Obijuan/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-building-13.png|width=300px]]           |[[https://github.com/Obijuan/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-id-holder-image-1.png|width=300px]]   | 
+| [[https://github.com/Obijuan/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-building-13.png|width=200px]]           |[[https://github.com/Obijuan/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-id-holder-image-1.png|width=400px]]   | 
 
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
