@@ -1,5 +1,4 @@
-<img src="" 
-width="400" align="center">
+<img src="https://github.com/Obijuan/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-id-holder-image-2.png" width="400" align="center">
 
 ## Repositorio
 
