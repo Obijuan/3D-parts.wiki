@@ -12,7 +12,7 @@ Pinza robótica modificada para llevar las acreditaciones
 | ------------- |-------------|
 | [bq-id-card-holder-robot-claw-2.fcstd](https://github.com/Obijuan/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/bq-id-card-holder-robot-claw-2.fcstd)  | Fichero fuente (en FreeCAD)
 | [bq-id-card-holder-robot-claw-printing-plate.stl](https://github.com/Obijuan/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/bq-id-card-holder-robot-claw-printing-plate.stl) | Bandeja con las piezas para imprimir
-| [mini-slide-marble.stl]() | Rampa (STL)
+| [bq-id-card-holder-robot-claw-2.step](https://github.com/Obijuan/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/bq-id-card-holder-robot-claw-2.step) | Fichero en STEP
 
 ## Fotos
 
