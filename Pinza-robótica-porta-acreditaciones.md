@@ -29,6 +29,7 @@ Pinza robótica modificada para llevar las acreditaciones
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
+* [Post en Diwo](http://diwo.bq.com/builds/construye-tu-p%E2%80%A6acreditaciones/)
 * [Pinza en Youmagine](https://www.youmagine.com/designs/robot-claw-id-badge-holder)
 * [Freecad](http://www.freecadweb.org/)
 
