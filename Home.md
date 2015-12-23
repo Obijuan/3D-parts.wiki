@@ -1,8 +1,7 @@
 ## Mis diseños imprimibles en 3D
-| [Pinza Robótica porta acreditaciones](https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones)       |    |    
+| [Pinza Robótica porta acreditaciones](https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones)       | [Carcasa para placa FPGA Icestick](https://github.com/Obijuan/3D-parts/wiki/Carcasa-para-placa-FPGA-Icestick)   |    
 |------------|----------|
-|[[https://github.com/bqlabs/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-id-holder-image-2.png|width=300px]] | 
-
+|[[https://github.com/bqlabs/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-id-holder-image-2.png|width=300px]] | [[https://github.com/Obijuan/3D-parts/raw/master/2015-12-23-icestick-case/images/icestick-case-4.png|width=300px]]
 | [Rampa para canicas](https://github.com/Obijuan/3D-parts/wiki/Rampa-para-Canicas)       |   [Sólidos platónicos](https://github.com/Obijuan/3D-parts/wiki/S%C3%B3lidos-plat%C3%B3nicos)        |    
 |------------|----------|
 |[[https://github.com/Obijuan/3D-parts/raw/master/mini-slide-for-marbles/images/slide-marbles-3.png|width=300px]]     | [[https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-4.png|width=300px]]  | 
