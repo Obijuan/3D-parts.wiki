@@ -5,7 +5,7 @@
 [Github repo](https://github.com/Obijuan/3D-parts/tree/master/2015-12-23-icestick-case)
 
 ## Introducción
-Carcasa para meter dentro la [tarjeta Icestick](http://www.latticesemi.com/icestick)
+Carcasa para la [tarjeta Icestick](http://www.latticesemi.com/icestick)
 
 ## Descargas
 | Fichero       | Descripción |
