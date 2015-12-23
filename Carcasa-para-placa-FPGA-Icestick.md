@@ -32,7 +32,7 @@ Carcasa para la [tarjeta Icestick](http://www.latticesemi.com/icestick)
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/icestick-board-case)
 * [Freecad](http://www.freecadweb.org/)
 
 
