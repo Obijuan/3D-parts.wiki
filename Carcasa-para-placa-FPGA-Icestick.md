@@ -18,7 +18,8 @@ Carcasa para meter dentro la tarjeta Icestick
 
 | [Album de fotos en G+](https://goo.gl/photos/3qvWoU8Tg2UtULcs8)          |           |
 |------------|----------|
-| [[|width=200px]]           |[[|width=400px]]   | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2015-12-23-icestick-case/images/icestick-case-1.png|width=300px]]           |[[https://github.com/Obijuan/3D-parts/raw/master/2015-12-23-icestick-case/images/icestick-case-2.png|width=300px]]   | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2015-12-23-icestick-case/images/icestick-case-3.png|width=300px]]
 
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
