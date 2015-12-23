@@ -1,8 +1,8 @@
-<img src="" width="400" align="center">
+<img src="https://github.com/Obijuan/3D-parts/raw/master/2015-12-23-icestick-case/images/icestick-case-4.png" width="400" align="center">
 
 ## Repositorio
 
-[Github repo]()
+[Github repo](https://github.com/Obijuan/3D-parts/tree/master/2015-12-23-icestick-case)
 
 ## Introducción
 
