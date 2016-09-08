@@ -35,7 +35,24 @@ Las piezas están diseñadas en [FreeCAD](http://www.freecadweb.org). Se han uti
 
 ### Parámetros
 
+Las piezas tiene **4 siguientes parámetros**:
+
+| Nombre parámetro  | Descripción | Valor por defecto |
+|-------------------|-------------|-------------------|
+| **thickness** | Espesor de las piezas | 3mm |
+| **side**      | Longitud del lado largo | 30mm  |
+| **mark_radius** | Radio de las marcas de los vértices | 1mm | 
+| **mark_depth**  | Profundidad de la marca | 1mm |
+
 ### Cambiando parámetros
+
+Abrir el proyecto en Freecad. Dentro de la **carpeta src**, abrir la **hoja de cálculo Parameters**. Nos aparecerán los 4 parámetros definidos. En otra ventana dejar la pieza, para ver cómo cambia al modificar los parámetros:
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-Penrose-tiling-Kicad-2.png)
+
+Las casillas en amarillo son las que debemos cambiar para modificar los parámetros. Típicamente, el parámetro que se modificará será **side**, que determina el tamaño completo de la pieza. En las fotos, las piezas tiene 30mm de lado
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-Penrose-tiling-Kicad-3.png)
 
 
 ## Descargas
