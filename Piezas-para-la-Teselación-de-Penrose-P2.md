@@ -81,7 +81,7 @@ También se han generado los **ficheros en step**, de los conjuntos de piezas 1 
 
 | [Album de fotos en G+]()          |           |
 |------------|----------|
-| [[|width=300px]]           |[[|width=300px]]   | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-kite-dart-2.jpg|width=300px]]           |[[https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-tiling-1.jpg|width=300px]]   | 
 
 
 ## Autor
