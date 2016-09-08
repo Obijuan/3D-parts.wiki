@@ -50,7 +50,7 @@ Abrir el proyecto en Freecad. Dentro de la **carpeta src**, abrir la **hoja de c
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-Penrose-tiling-Kicad-2.png)
 
-Las casillas en amarillo son las que debemos cambiar para modificar los parámetros. Típicamente, el parámetro que se modificará será **side**, que determina el tamaño completo de la pieza. En las fotos, las piezas tiene 30mm de lado
+Las **casillas en amarillo** son las que debemos cambiar para modificar los parámetros. Típicamente, el parámetro que se modificará será **side**, que determina el tamaño completo de la pieza. En las fotos, las piezas tiene 30mm de lado
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-Penrose-tiling-Kicad-3.png)
 
@@ -58,7 +58,11 @@ Las casillas en amarillo son las que debemos cambiar para modificar los parámet
 ## Descargas
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | TODO
+| [P2-Penrose-Tiles.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/P2-Penrose-Tiles.fcstd) | Fichero fuente en Freecad con las dos piezas y ejemplos de teselados |
+| []() | Conjunto 1: Pieza Cometa de 30mm de lado. STL para imprimir |
+| []() | Conjunto 1: Pieza Flecha de 30mm de lado. STL para imprimir |
+| []() | Conjunto 2: Pieza Cometa de 40mm de lado. STL para imprimir |
+| []() | Conjunto 2: Pieza Flecha de 40mm de lado. STL para imprimir |
 
 
 ## Fotos
