@@ -9,6 +9,8 @@ Existen muchas formas de [teselar](https://es.wikipedia.org/wiki/Teselaci%C3%B3n
 
 Penrose propuse **3 conjuntos de piezas** para lograr **teselaciones aperiódicas**, denominados P1, P2 y P3. La que se presenta aquí es la **P2**. Se han modelado las dos **piezas en Freecad**, de forma **paramétrica** para que puedan ser impresas en 3D y jugar a **teselar el plano con ellas**
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-Penrose-tiling-example-2-top.png)
+
 ## Piezas P2: Cometa y flecha
 Las piezas que componen el **conjunto P2 de Penrose** se denominan **Cometa** (_kite_) y **flecha** (_dart_)
 
