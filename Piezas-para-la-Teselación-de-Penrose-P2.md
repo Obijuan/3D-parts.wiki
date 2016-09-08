@@ -15,11 +15,11 @@ Las piezas que componen el **conjunto P2 de Penrose** se denominan **Cometa** (_
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-kite-dart-description-1-es.png)
 
 ### Reglas de unión
-Para conseguir la **teselación aperiódica de Penrose**, las dos piezas **NO se pueden unir de cualquier forma**. Las piezas tienen unas marcas: hendiduras cirulares en algunos vertices. Las reglas que se deben cumplir son:
+Para conseguir la **teselación aperiódica de Penrose**, las dos piezas **NO se pueden unir de cualquier forma**. Las piezas tienen unas **marcas**: hendiduras cirulares en algunos vertices. **Las reglas que se deben cumplir son**:
 
-* Las piezas se unen por su lados de igual longitud. No es válido unir un lado largo con uno corto de otra pieza
+* **Regla 1**: Las piezas se unen por su lados de igual longitud. No es válido unir un lado largo con uno corto de otra pieza
 
-* Al unir dos piezas, sus marcas deben coincidir. No es válido unir un vértice con marco con otro que no la tiene
+* **Regla 2**: Al unir dos piezas, sus marcas deben coincidir. No es válido unir un vértice con marca con otro que no la tiene
 
 
 
