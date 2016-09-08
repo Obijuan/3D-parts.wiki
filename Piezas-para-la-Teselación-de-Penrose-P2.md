@@ -27,7 +27,11 @@ Para conseguir la **teselación aperiódica de Penrose**, las dos piezas **NO se
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/Rule-2-ok-nok.png)
 
+## Piezas paramétricas en Freecad
 
+### Parámetros
+
+### Cambiando parámetros
 
 
 ## Descargas
