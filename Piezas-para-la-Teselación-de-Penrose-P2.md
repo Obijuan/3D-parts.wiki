@@ -1,4 +1,4 @@
-<img src="" width="400" align="center">
+<img src="https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-tiling-2-white.jpg" width="400" align="center">
 
 ## Repositorio
 
