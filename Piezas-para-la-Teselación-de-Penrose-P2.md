@@ -21,7 +21,11 @@ Para conseguir la **teselación aperiódica de Penrose**, las dos piezas **NO se
 
 * **Regla 1**: Las piezas se unen por su lados de igual longitud. No es válido unir un lado largo con uno corto de otra pieza
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/Rule-1-ok-nok.png)
+
 * **Regla 2**: Al unir dos piezas, sus marcas deben coincidir. No es válido unir un vértice con marca con otro que no la tiene
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/Rule-2-ok-nok.png)
 
 
 
