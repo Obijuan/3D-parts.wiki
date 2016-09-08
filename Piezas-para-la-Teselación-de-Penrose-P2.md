@@ -7,10 +7,10 @@
 ## Introducción
 Existen muchas formas de [teselar](https://es.wikipedia.org/wiki/Teselaci%C3%B3n_de_Penrose) un plano, es decir, cubrirlo completamente con piezas sin que haya hueco entre ellas. Una de esas formas es la [Teselación de Penrose](https://es.wikipedia.org/wiki/Teselaci%C3%B3n_de_Penrose), que tiene la propiedad de ser no periódica: si desplazamos una copia no coincidirá exactamente con el original
 
-Penrose propuse **3 conjuntos de piezas** para lograr **teselaciones aperiódicas**, denominados P1, P2 y P3. La que se presenta aquí es la **P2**.
+Penrose propuse **3 conjuntos de piezas** para lograr **teselaciones aperiódicas**, denominados P1, P2 y P3. La que se presenta aquí es la **P2**. Se han modelado las dos **piezas en Freecad**, de forma **paramétrica** para que puedan ser impresas en 3D y jugar a **teselar el plano con ellas**
 
 ## Piezas P2: Cometa y flecha
-
+Las piezas que componen el **conjunto P2 de Penrose** se denominan **Cometa** (_kite_) y **flecha** (_dart_)
 
 
 ## Descargas
