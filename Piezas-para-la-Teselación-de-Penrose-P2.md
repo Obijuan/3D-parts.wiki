@@ -4,6 +4,12 @@
 
 [Github repo](https://github.com/Obijuan/3D-parts/tree/master/2016-09-07-P2-Penrose-Tilling)
 
+## VideoBlog
+
+[Capítulo 24: Teselación de Penrose P2](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-24:-Teselaci%C3%B3n-de-Penrose-P2)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/FiMD4YtnTlE/0.jpg)](https://www.youtube.com/watch?v=FiMD4YtnTlE&index=24&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
+
 ## Introducción
 Existen muchas formas de [teselar](https://es.wikipedia.org/wiki/Teselaci%C3%B3n_de_Penrose) un plano, es decir, cubrirlo completamente con piezas sin que haya hueco entre ellas. Una de esas formas es la [Teselación de Penrose](https://es.wikipedia.org/wiki/Teselaci%C3%B3n_de_Penrose), que tiene la propiedad de ser no periódica: si desplazamos una copia no coincidirá exactamente con el original
 
