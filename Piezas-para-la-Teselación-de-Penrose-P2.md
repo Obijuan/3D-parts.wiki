@@ -29,6 +29,10 @@ Para conseguir la **teselación aperiódica de Penrose**, las dos piezas **NO se
 
 ## Piezas paramétricas en Freecad
 
+Las piezas están diseñadas en [FreeCAD](http://www.freecadweb.org). Se han utilizado **bocetos paramétricos** que luego se extruyen para generar las piezas
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-Penrose-tiling-Kicad-1.png)
+
 ### Parámetros
 
 ### Cambiando parámetros
