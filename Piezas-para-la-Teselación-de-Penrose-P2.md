@@ -79,7 +79,7 @@ También se han generado los **ficheros en step**, de los conjuntos de piezas 1 
 
 ## Fotos
 
-| [Album de fotos en G+]()          |           |
+| [Album de fotos en G+](https://goo.gl/photos/rzaEuaD4jyxxpesy5)          |           |
 |------------|----------|
 | [[https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-kite-dart-2.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-kite-dart-1.png|width=300px]] |      
 |[[https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-tiling-1.jpg|width=300px]]   | [[https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-tiling-2.jpg|width=300px]] |
