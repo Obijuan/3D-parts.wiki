@@ -88,7 +88,8 @@ También se han generado los **ficheros en step**, de los conjuntos de piezas 1 
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 ## Licencia
-Imagen
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/attribution-share-alike-creative-commons-license.png)
 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -98,4 +99,4 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 
 
 ## Noticias
-* **7/Sep/2016**: Añadida la pieza a esta wiki
+* **8/Sep/2016**: Añadida la pieza a esta wiki
