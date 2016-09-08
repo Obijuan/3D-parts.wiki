@@ -56,6 +56,9 @@ Las **casillas en amarillo** son las que debemos cambiar para modificar los par�
 
 
 ## Descargas
+
+Las piezas son paramétricas, pero se han generado **los STLs de dos conjuntos**: de **30mm** y **40mm** de lado, con el resto de parámetros con sus valores por defecto, listas para imprimir
+
 | Fichero       | Descripción |
 | ------------- |-------------|
 | [P2-Penrose-Tiles.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/P2-Penrose-Tiles.fcstd) | Fichero fuente en Freecad con las dos piezas y ejemplos de teselados |
