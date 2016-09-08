@@ -96,6 +96,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 ## Enlaces
 * [Pieza en Youmagine]()
 * [Freecad](http://www.freecadweb.org/)
+* [Teselación de Penrose](https://es.wikipedia.org/wiki/Teselaci%C3%B3n_de_Penrose) (Wikipedia)
 
 
 ## Noticias
