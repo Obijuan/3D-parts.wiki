@@ -5,6 +5,12 @@
 [Github repo](https://github.com/Obijuan/3D-parts/tree/master/2016-09-07-P2-Penrose-Tilling)
 
 ## Introducción
+Existen muchas formas de [teselar](https://es.wikipedia.org/wiki/Teselaci%C3%B3n_de_Penrose) un plano, es decir, cubrirlo completamente con piezas sin que haya hueco entre ellas. Una de esas formas es la [Teselación de Penrose](https://es.wikipedia.org/wiki/Teselaci%C3%B3n_de_Penrose), que tiene la propiedad de ser no periódica: si desplazamos una copia no coincidirá exactamente con el original
+
+Penrose propuse **3 conjuntos de piezas** para lograr **teselaciones aperiódicas**, denominados P1, P2 y P3. La que se presenta aquí es la **P2**.
+
+## Piezas P2: Cometa y flecha
+
 
 
 ## Descargas
