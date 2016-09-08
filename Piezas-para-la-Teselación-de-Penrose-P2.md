@@ -94,7 +94,7 @@ También se han generado los **ficheros en step**, de los conjuntos de piezas 1 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/penrose-p2-tiles)
 * [Freecad](http://www.freecadweb.org/)
 * [Teselación de Penrose](https://es.wikipedia.org/wiki/Teselaci%C3%B3n_de_Penrose) (Wikipedia)
 
