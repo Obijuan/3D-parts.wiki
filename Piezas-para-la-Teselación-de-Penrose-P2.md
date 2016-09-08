@@ -12,6 +12,8 @@ Penrose propuse **3 conjuntos de piezas** para lograr **teselaciones aperiódica
 ## Piezas P2: Cometa y flecha
 Las piezas que componen el **conjunto P2 de Penrose** se denominan **Cometa** (_kite_) y **flecha** (_dart_)
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-kite-dart-description-1-es.png)
+
 
 ## Descargas
 | Fichero       | Descripción |
