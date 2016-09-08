@@ -59,10 +59,10 @@ Las **casillas en amarillo** son las que debemos cambiar para modificar los par√
 | Fichero       | Descripci√≥n |
 | ------------- |-------------|
 | [P2-Penrose-Tiles.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/P2-Penrose-Tiles.fcstd) | Fichero fuente en Freecad con las dos piezas y ejemplos de teselados |
-| []() | Conjunto 1: Pieza Cometa de 30mm de lado. STL para imprimir |
-| []() | Conjunto 1: Pieza Flecha de 30mm de lado. STL para imprimir |
-| []() | Conjunto 2: Pieza Cometa de 40mm de lado. STL para imprimir |
-| []() | Conjunto 2: Pieza Flecha de 40mm de lado. STL para imprimir |
+| [Set-1-kite-30mm-side.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/Set-1-kite-30mm-side.stl) | Conjunto 1: Pieza Cometa de 30mm de lado. STL para imprimir |
+| [Set-1-dart-30mm-side.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/Set-1-dart-30mm-side.stl) | Conjunto 1: Pieza Flecha de 30mm de lado. STL para imprimir |
+| [Set-2-kite-40mm-side.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/Set-2-kite-40mm-side.stl) | Conjunto 2: Pieza Cometa de 40mm de lado. STL para imprimir |
+| [Set-2-dart-40mm-side.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/Set-2-dart-40mm-side.stl) | Conjunto 2: Pieza Flecha de 40mm de lado. STL para imprimir |
 
 
 ## Fotos
