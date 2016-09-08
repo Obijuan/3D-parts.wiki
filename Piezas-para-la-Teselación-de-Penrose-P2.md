@@ -67,6 +67,15 @@ Las piezas son paramétricas, pero se han generado **los STLs de dos conjuntos**
 | [Set-2-kite-40mm-side.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/Set-2-kite-40mm-side.stl) | Conjunto 2: Pieza Cometa de 40mm de lado. STL para imprimir |
 | [Set-2-dart-40mm-side.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/Set-2-dart-40mm-side.stl) | Conjunto 2: Pieza Flecha de 40mm de lado. STL para imprimir |
 
+También se han generado los **ficheros en step**, de los conjuntos de piezas 1 y 2, para poder verlas con cualquier herramienta de CAD:
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| [Set1-kite-30mm.step](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/step/Set1-kite-30mm.step) | Conjunto 1: Pieza Cometa de 30mm de lado. STEP |
+| [Set1-dart-30mm.step](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/step/Set1-dart-30mm.step) | Conjunto 1: Pieza Flecha de 30mm de lado. STEP |
+| [Set2-kite-40mm.step](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/step/Set2-kite-40mm.step) | Conjunto 2: Pieza Cometa de 40mm de lado. STEP  |
+| [Set2-dart-40mm.step](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/step/Set2-dart-40mm.step) | Conjunto 2: Pieza Flecha de 40mm de lado. STEP  |
+
 
 ## Fotos
 
