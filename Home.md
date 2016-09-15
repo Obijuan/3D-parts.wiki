@@ -16,6 +16,14 @@
 ## Historia
 Los diseños anteriores están publicados [en esta wiki](http://www.iearobotics.com/wiki/index.php?title=Objetos_3D)
 
+## Autor
+
+TODO
+
+## Licencia
+
+TODO
+
 ## Noticias
 *  **23/Dic/2015**: Carcasa para placa Icestick
 *  **3/Dic/2015**: Pinza robótica porta acreditaciones
