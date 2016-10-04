@@ -18,13 +18,14 @@ Los diseños anteriores están publicados [en esta wiki](http://www.iearobotics.
 
 ## Autor
 
-TODO
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
 
 ## Licencia
 
 TODO
 
 ## Noticias
+*  **08/Sep/2016**: Pieza para la teselación de Penrose
 *  **23/Dic/2015**: Carcasa para placa Icestick
 *  **3/Dic/2015**: Pinza robótica porta acreditaciones
 *  **6/Julio/2015**: Rampa para canicas
