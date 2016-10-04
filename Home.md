@@ -22,7 +22,7 @@ Los diseños anteriores están publicados [en esta wiki](http://www.iearobotics.
 
 ## Licencia
 
-TODO
+![](https://github.com/Obijuan/3D-parts/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
 
 ## Noticias
 *  **08/Sep/2016**: Pieza para la teselación de Penrose
