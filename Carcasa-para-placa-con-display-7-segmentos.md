@@ -11,11 +11,11 @@ Para probar [el ejemplo del contador](https://github.com/FPGAwars/icestudio-exam
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| [7seg-box.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/7seg-box.fcstd) | Fichero fuente, en FreeCAD  |
-| [7seg-box-bottom.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/stl/7seg-box-bottom.stl) | Parte inferior. STL |
-| [7seg-box-top.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/stl/7seg-box-top.stl) | Parte superior. Modelo 1. STL |
-| [7seg-box-top-m2.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/stl/7seg-box-top-m2.stl) | Parte superior. Modeo 2. STL
-| [7seg-cover.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/stl/7seg-cover.stl) | Visera. STL
+| [7seg-box.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/7seg-box.fcstd) | Fichero fuente, en **FreeCAD**  |
+| [7seg-box-bottom.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/stl/7seg-box-bottom.stl) | Parte inferior. **STL** |
+| [7seg-box-top.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/stl/7seg-box-top.stl) | Parte superior. Modelo 1. **STL** |
+| [7seg-box-top-m2.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/stl/7seg-box-top-m2.stl) | Parte superior. Modeo 2. **STL**
+| [7seg-cover.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/stl/7seg-cover.stl) | Visera. **STL**
 
 Ficheros en **formato STEP** para poderlos abrir con otras herramientas CAD
 
