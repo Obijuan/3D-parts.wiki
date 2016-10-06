@@ -11,7 +11,7 @@ Carcasa para la [tarjeta Icestick](http://www.latticesemi.com/icestick)
 | Fichero       | Descripción |
 | ------------- |-------------|
 | [icestick-case.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2015-12-23-icestick-case/icestick-case.fcstd)  | Fichero fuente (en FreeCAD)
-| [](https://github.com/Obijuan/3D-parts/blob/master/2015-12-23-icestick-case/step/icestick-case.step) | Fichero en STEP
+| [icestick-case.step](https://github.com/Obijuan/3D-parts/blob/master/2015-12-23-icestick-case/step/icestick-case.step) | Fichero en STEP
 | [icestick-case-printing-plate.stl](https://github.com/Obijuan/3D-parts/raw/master/2015-12-23-icestick-case/stl/icestick-case-printing-plate.stl) | Bandeja con las piezas superior e inferior, para imprimir (STL)
 | [icestick-case-bottom.stl](https://github.com/Obijuan/3D-parts/raw/master/2015-12-23-icestick-case/stl/icestick-case-bottom.stl) | Parte inferior (STL)
 | [icestick-case-top.stl](https://github.com/Obijuan/3D-parts/raw/master/2015-12-23-icestick-case/stl/icestick-case-top.stl) | Parte superior (STL)
