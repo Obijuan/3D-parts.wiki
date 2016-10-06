@@ -5,6 +5,7 @@
 |------------|----------|
 | hola | [[https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-tiling-2-white.jpg|width=300px]]
 
+
 | [Pinza Robótica porta acreditaciones](https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones)       | [Carcasa para placa FPGA Icestick](https://github.com/Obijuan/3D-parts/wiki/Carcasa-para-placa-FPGA-Icestick)   |    
 |------------|----------|
 |[[https://github.com/bqlabs/Generic-3D-designs/raw/master/bq-id-card-holders/robot-claw-holder/images/robot-claw-id-holder-image-2.png|width=300px]] | [[https://github.com/Obijuan/3D-parts/raw/master/2015-12-23-icestick-case/images/icestick-case-4.png|width=300px]]
