@@ -5,6 +5,7 @@
 [Github repo](https://github.com/Obijuan/3D-parts/tree/master/2016-10-05-7seg-box)
 
 ## Introducción
+Para probar [el ejemplo del contador](https://github.com/FPGAwars/icestudio-examples/tree/master/Icezum-alhambra/Contador-7seg) en un display de 7 segmentos con **FPGA** en la [tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), soldé una plaquita. Para que los cables no quedasen expuestos y diese problemas, decidí crear **una carcasa imprimible** para la placa, usando **FreeCAD**. Además decidí añadir una **visera** para que el 7 segmentos esté más oscuro y se vean mejor los dígitos
 
 ## Descargas
 
