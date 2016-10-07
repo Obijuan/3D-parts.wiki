@@ -35,6 +35,12 @@ Ficheros en **formato STEP** para poderlos abrir con otras herramientas CAD
 
 ## Montaje
 
+### Paso 1: Imprimir todas las piezas
+
+Bajar los ficheros STL de las piezas e imprimirlas. De la parte superior, hay *dos modelos*. En el *modelo 1* el display queda a ras de la tapa. En el *modelo 2*, hay un hueco para incluir la visera
+
+
+
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 ## Licencia
