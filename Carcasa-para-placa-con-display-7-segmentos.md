@@ -26,7 +26,6 @@ Ficheros en **formato STEP** para poderlos abrir con otras herramientas CAD
 | [7seg-top-part-model2.step](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/step/7seg-top-part-model2.step) | Parte superior. Modelo 2. STEP |
 | [7seg-cover.step](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/step/7seg-cover.step) | Visera. STEP |
 
-
 ## Fotos
 
 | [Album de fotos en G+](https://goo.gl/photos/cafdAX3ZZkZzfoy36)   |           |
@@ -34,11 +33,13 @@ Ficheros en **formato STEP** para poderlos abrir con otras herramientas CAD
 | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-2.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-4.jpg|width=300px]] |      
 | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-parts.png|width=300px]]   | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-3.jpg|width=300px]] |
 
+## Montaje
+
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 ## Licencia
 
-![]()
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/attribution-share-alike-creative-commons-license.png)
 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
