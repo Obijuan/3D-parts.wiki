@@ -21,7 +21,10 @@ Ficheros en **formato STEP** para poderlos abrir con otras herramientas CAD
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() |  STEP |
+| [7seg-Bottom-part.step](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/step/7seg-Bottom-part.step) |  Parte inferior. STEP |
+| [7seg-top-part-model1.step](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/step/7seg-top-part-model1.step) | Parte Superior. Modelo 1. STEP |
+| [7seg-top-part-model2.step](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/step/7seg-top-part-model2.step) | Parte superior. Modelo 2. STEP |
+| [7seg-cover.step](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/step/7seg-cover.step) | Visera. STEP |
 
 
 ## Fotos
