@@ -37,8 +37,9 @@ Ficheros en **formato STEP** para poderlos abrir con otras herramientas CAD
 
 ### Paso 1: Imprimir todas las piezas
 
-Bajar los ficheros STL de las piezas e imprimirlas. De la parte superior, hay *dos modelos*. En el *modelo 1* el display queda a ras de la tapa. En el *modelo 2*, hay un hueco para incluir la visera
+Bajar los **ficheros STL** de las piezas e **imprimirlas**. De la parte superior, hay *dos modelos*. En el *modelo 1* el display queda a ras de la tapa. En el *modelo 2*, hay un hueco para incluir la visera. Elegir uno de los dos. En este ejemplo de montaje se ha elegido el modelo 2
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-mount-1.jpg)
 
 
 ## Autor
