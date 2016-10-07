@@ -41,11 +41,11 @@ Bajar los **ficheros STL** de las piezas e **imprimirlas**. De la parte superior
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-mount-1.jpg)
 
-## Paso 2: Colocar la placa sobre la parte inferior
+### Paso 2: Colocar la placa sobre la parte inferior
 
-## Paso 3: Colocar la visera sobre el display de 7 segmentos
+### Paso 3: Colocar la visera sobre el display de 7 segmentos
 
-## Pase 4: Colocar la tapa superior. ¡Listo!
+### Pase 4: Colocar la tapa superior. ¡Listo!
 
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
