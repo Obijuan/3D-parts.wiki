@@ -29,7 +29,7 @@ Ficheros en **formato STEP** para poderlos abrir con otras herramientas CAD
 
 ## Fotos
 
-| [Album de fotos en G+]()          |           |
+| [Album de fotos en G+](https://goo.gl/photos/cafdAX3ZZkZzfoy36)   |           |
 |------------|----------|
 | [[|width=300px]]     | [[|width=300px]] |      
 | [[|width=300px]]   | [[|width=300px]] |
