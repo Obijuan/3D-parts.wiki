@@ -49,6 +49,8 @@ Presionar para que encaje bien (entra a presión)
 
 ### Paso 3: Colocar la visera sobre el display de 7 segmentos
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-mount-3.jpg)
+
 ### Pase 4: Colocar la tapa superior. ¡Listo!
 
 ## Autor
