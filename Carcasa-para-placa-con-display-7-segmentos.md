@@ -31,8 +31,8 @@ Ficheros en **formato STEP** para poderlos abrir con otras herramientas CAD
 
 | [Album de fotos en G+](https://goo.gl/photos/cafdAX3ZZkZzfoy36)   |           |
 |------------|----------|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-2.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-parts.png|width=300px]] |      
-| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-4.jpg|width=300px]]   | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-3.jpg|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-2.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-4.jpg|width=300px]] |      
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-parts.png|width=300px]]   | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-3.jpg|width=300px]] |
 
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
