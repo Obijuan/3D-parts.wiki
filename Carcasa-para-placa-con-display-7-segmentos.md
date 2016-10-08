@@ -65,6 +65,8 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 
 ## Enlaces
 * [Pieza en Youmagine]()
+* [Tarjeta entrenadora FPGA Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Ejemplo de contador](https://github.com/FPGAwars/icestudio-examples/tree/master/Icezum-alhambra/Contador-7seg) para la Icezum Alhambra, en Icestudio
 * [Freecad](http://www.freecadweb.org/)
 
 ## Noticias
