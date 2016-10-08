@@ -53,6 +53,8 @@ Presionar para que encaje bien (entra a presión)
 
 ### Pase 4: Colocar la tapa superior. ¡Listo!
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-mount-4.jpg)
+
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 ## Licencia
