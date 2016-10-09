@@ -46,7 +46,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Porrón by IOL](http://www.thingiverse.com/thing:1779530), en thingiverse
 
 ## Noticias
-* **7/Oct/2016**: Añadida la pieza a esta wiki
+* **9/Oct/2016**: Añadida la pieza a esta wiki
 
 
 
