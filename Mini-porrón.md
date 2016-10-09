@@ -5,7 +5,7 @@
 [Github repo](https://github.com/Obijuan/3D-parts/tree/master/2016-10-09-mini-porron)
 
 ## Introducción
-Prueba de concepto de un **porrón imprimible** en 3D, de pequeño tamaño. Se me ocurrió hacerlo cuando vi este porrón en thingiverse, del usuario iop.
+Prueba de concepto de un **porrón imprimible** en 3D, de pequeño tamaño. Se me ocurrió hacerlo cuando vi [este porrón en thingiverse](http://www.thingiverse.com/thing:1779530), del usuario [iol](http://www.thingiverse.com/iol/about).
 
 ## Descargas
 
