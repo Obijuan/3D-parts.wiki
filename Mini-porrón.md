@@ -5,7 +5,11 @@
 [Github repo](https://github.com/Obijuan/3D-parts/tree/master/2016-10-09-mini-porron)
 
 ## Introducción
-Prueba de concepto de un **porrón imprimible** en 3D, de pequeño tamaño. Se me ocurrió hacerlo cuando vi [este porrón en thingiverse](http://www.thingiverse.com/thing:1779530), del usuario [iol](http://www.thingiverse.com/iol/about).
+Prueba de concepto de un **porrón imprimible** en 3D, de pequeño tamaño. Se me ocurrió hacerlo cuando vi [este porrón en thingiverse](http://www.thingiverse.com/thing:1779530), del usuario [iol](http://www.thingiverse.com/iol/about). En vez de imprimir el original, decidí hacer uno nuevo por varios motivos:
+
+* El original no tiene una licencia libre (Las licencias non-comercial no son libres)
+* El original no tiene las fuentes publicadas, por lo que no es posible modificarlo, ni aprender cómo está hecho
+* Quería saber cómo hacer un primer diseño, usando la herramienta libre **FreeCAD**
 
 ## Descargas
 
@@ -30,6 +34,9 @@ Prueba de concepto de un **porrón imprimible** en 3D, de pequeño tamaño. Se m
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/attribution-share-alike-creative-commons-license.png)
 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Créditos 
+* [iol](http://www.thingiverse.com/iol/about) es el autor original del [primer porrón impreso en 3D](http://www.thingiverse.com/thing:1779530). ¡Gracias! ¡Es muy inspirador!
 
 ## Enlaces
 * [Pieza en Youmagine]()
