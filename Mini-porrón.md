@@ -10,7 +10,7 @@ Prueba de concepto de un **porrón imprimible** en 3D, de pequeño tamaño. Se m
 * El original no tiene una licencia libre (Las licencias non-comercial no son libres)
 * El original no tiene las fuentes publicadas, por lo que no es posible modificarlo, ni aprender cómo está hecho
 * Quería saber cómo hacer un primer diseño, usando la herramienta libre **FreeCAD**
-* Quería tener un porrones pequeños, que fueran los "nuevos chupitos" :-D
+* Quería tener porrones pequeños, que fueran los "nuevos chupitos", para probarlos en fiestas :-D
 
 ## Descargas
 
