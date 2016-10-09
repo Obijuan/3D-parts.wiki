@@ -16,9 +16,9 @@ Prueba de concepto de un **porrón imprimible** en 3D, de pequeño tamaño. Se m
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | Fichero fuente, en **FreeCAD**  |
-| []() | Porron. **STL** |
-| []() | Porron. **STEP** |
+| [porron.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/porron.fcstd) | Fichero fuente, en **FreeCAD**  |
+| [porron.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/stl/porron.stl) | Porron. **STL** |
+| [porron.step](https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/step/porron.step) | Porron. **STEP** |
 
 ## Fotos
 
