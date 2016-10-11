@@ -6,7 +6,9 @@
 
 ## Introducción
 
-[Printable Circuit Board](https://www.youmagine.com/designs/ultimaker-heated-bed-mosfet-relay-hack-v2)
+Circuito con un led "hola mundo" montado sobre una placa de circuito impresa imprimible en 3D. Es una idea creada por **Jonathan Bischof**, donde ha redefinido el concepto **PCB** a [Printable Circuit Board](https://www.youmagine.com/designs/ultimaker-heated-bed-mosfet-relay-hack-v2) :-)  
+
+
 
 ## Descargas
 
@@ -36,7 +38,7 @@ TODO
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Créditos 
-* 
+* [Jonathan Bischof](https://www.youmagine.com/jonnybischof/designs) es el creador de la idea de hacer placas de circuito impreso con la impresora 3D ¡Gracias!
 
 ## Enlaces
 * [Pieza en Youmagine]()
