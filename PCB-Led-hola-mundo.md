@@ -26,8 +26,11 @@
 | [[|width=300px]]     | [[|width=300px]] |    
 | [[|width=300px]]     | [[|width=300px]] |    
 
-## Instrucciones
-TODO
+## Instrucciones de montaje
+
+### Paso 1: Componentes necesarios
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-01.jpg)
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
