@@ -6,7 +6,7 @@
 
 ## Introducción
 
-Circuito con un led "hola mundo" montado sobre una placa de circuito impresa imprimible en 3D. Es una idea creada por **Jonathan Bischof**, donde ha redefinido el concepto **PCB** a [Printable Circuit Board](https://www.youmagine.com/designs/ultimaker-heated-bed-mosfet-relay-hack-v2) :-)  
+**Circuito** con un led "hola mundo" montado sobre **una placa de circuito impresa imprimible en 3D**. Es una idea creada por **Jonathan Bischof**, donde ha redefinido el concepto **PCB** a [Printable Circuit Board](https://www.youmagine.com/designs/ultimaker-heated-bed-mosfet-relay-hack-v2) :-)  
 
 
 
