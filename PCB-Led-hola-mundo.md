@@ -1,1 +1,49 @@
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-04.jpg)
+
+## Repositorio
+
+[Github repo](https://github.com/Obijuan/3D-parts/tree/master/2011-10-11-printable-led-pcb)
+
+## Introducción
+
+
+## Descargas
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| [ | Fichero fuente, en **FreeCAD**  |
+| [porron.stl]() |  **STL** |
+| [porron.step]( |  **STEP** |
+
+## Fotos
+
+| [Album de fotos en G+]()   |           |
+|------------|----------|
+| [[|width=300px]]     | [[|width=300px]] |      
+| [[|width=300px]]     | [[|width=300px]] |    
+| [[|width=300px]]     | [[|width=300px]] |    
+
+## Instrucciones
 TODO
+
+## Autor
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+## Licencia
+
+![]()
+
+Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Créditos 
+* 
+
+## Enlaces
+* [Pieza en Youmagine]()
+* [Freecad](http://www.freecadweb.org/)
+
+## Noticias
+* **11/Oct/2016**: Añadida la pieza a esta wiki
+
+
+
+
