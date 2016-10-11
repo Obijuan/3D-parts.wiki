@@ -6,6 +6,7 @@
 
 ## Introducción
 
+[Printable Circuit Board](https://www.youmagine.com/designs/ultimaker-heated-bed-mosfet-relay-hack-v2)
 
 ## Descargas
 
