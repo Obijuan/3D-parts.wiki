@@ -140,7 +140,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Jonathan Bischof](https://www.youmagine.com/jonnybischof/designs) es el creador de la idea de hacer placas de circuito impreso con la impresora 3D ¡Gracias!
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/hello-world-led-3d-printable-board)
 * [Freecad](http://www.freecadweb.org/)
 * [Printable Circuit Board](https://www.youmagine.com/designs/ultimaker-heated-bed-mosfet-relay-hack-v2), by Jonathan Bischof
 * [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
