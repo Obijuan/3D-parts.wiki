@@ -102,7 +102,7 @@ En la parte inferior, abrir las patas para que la resistencia no se caiga
 
 ### Paso 6: Cortar las patas y meterlas en las canaletas
 
-Con unos *alicates de puntas afiladas* se cortan las patas de los componentes, desde la parte inferior. Hay que hacer que tengan una longitud suficiente para llegar con ellas al pin donde van conectadas
+Con unos **alicates de puntas afiladas** se cortan las patas de los componentes, desde la parte inferior. Hay que hacer que tengan una longitud suficiente para llegar con ellas al pin donde van conectadas
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-06-1.jpg)
 
