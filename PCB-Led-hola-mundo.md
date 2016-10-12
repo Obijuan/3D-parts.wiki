@@ -98,7 +98,7 @@ Meter la resistencia en su hueco. Da igual la orientación de las patas
 
 En la parte inferior, abrir las patas para que la resistencia no se caiga
 
-![]()
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-05-3.jpg)
 
 ### Paso 6: Cortar las patas y meterlas en las canaletas
 
