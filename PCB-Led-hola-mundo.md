@@ -84,6 +84,10 @@ Insertamos el led de 3mm en su hueco. **¡Cuidado con la polaridad!** ¡**La pat
 
 En la imagen se ha marcado con un **+** la posición de la **pata más larga**
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-04-3.jpg)
+
+En la parte inferior, abrir las patas del led para que no se salga
+
 ### Paso 5: Insertar la resistencia
 
 ### Paso 6: Cortar las patas y meterlas en las canaletas
