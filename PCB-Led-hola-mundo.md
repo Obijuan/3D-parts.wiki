@@ -17,8 +17,9 @@ La placa está dieñada en [FreeCAD](http://www.freecadweb.org/). En la parte in
 | Fichero       | Descripción |
 | ------------- |-------------|
 | [pcb-led.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/pcb-led.fcstd) | Fichero fuente, en **FreeCAD**  |
-| [porron.stl]() |  **STL** |
-| [porron.step]( |  **STEP** |
+| [pcb-led.stl](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/stl/pcb-led.stl) | PCB para imprimir.  **STL** |
+| [pcb-led.step](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/step/pcb-led.step) | PCB. **STEP** |
+| [pcb-led-with-components.step](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/step/pcb-led-with-components.step) | PCB con componentes. **STEP** |
 
 ## Fotos
 
