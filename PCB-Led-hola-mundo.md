@@ -52,6 +52,8 @@ Necesitamos los siguientes **componentes**:
 
 ### Paso 2: Repasar los taladros con la chincheta
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-02.jpg)
+
 ### Paso 3: 
 
 ## Autor
