@@ -74,6 +74,10 @@ Introducir el **conector** acodado de 2 pines a **presión**. Se mete con los de
 
 ### Paso 4: Insertar el led de 3mm
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-04-1.jpg)
+
+Insertamos el led de 3mm en su hueco. **¡Cuidado con la polaridad!** ¡**La pata más larga** es la que se pone **más cerca del conector**!
+
 ### Paso 5: Insertar la resistencia
 
 ### Paso 6: Cortar las patas y meterlas en las canaletas
