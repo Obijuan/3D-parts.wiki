@@ -112,6 +112,10 @@ Doblar las patas para que queden dentro de las canaletas
 
 ### Paso 7: Dar tres puntos de soldadura
 
+Usa un **soldador** para unir con estaño las patas, en los tres puntos indicados. No tocas las paredes de las canaletas para no derretir el plástico
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-07-1.png)
+
 ### Paso 8: ¡Listo! Conectar a la placa
 
 ## Autor
