@@ -56,6 +56,10 @@ Necesitamos los siguientes **componentes**:
 
 Si observamos la **placa** impresa por la **parte inferior**, vemos la **canaleta** pero **no los taladros**. Esto es porque hay una capa muy fina de plástico (0.2mm) necesaria para que la canaleta se imprima bien. Usaremos una **chincheta** para **repasar estos taladros**
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-02-2.jpg)
+
+Introducimos la *chicheta* por los *taladros de la parte superior* y presionamos ligeramente hasta que atraviese la capa de plástico y aparezca por la *parte inferior*
+
 ### Paso 3: 
 
 ## Autor
