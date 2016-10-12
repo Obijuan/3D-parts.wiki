@@ -64,8 +64,17 @@ Introducimos la **chicheta** por los **taladros de la parte superior** y presion
 
 Repetimos la operación con los **6 taladros** que hay. Todos se deben ver desde la parte inferior
 
+### Paso 3: Insertar el conector de 2 pines
 
-### Paso 3: 
+### Paso 4: Insertar el led de 3mm
+
+### Paso 5: Insertar la resistencia
+
+### Paso 6: Cortar las patas y meterlas en las canaletas
+
+### Paso 7: Dar tres puntos de soldadura
+
+### Paso 8: ¡Listo! Conectar a la placa
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
