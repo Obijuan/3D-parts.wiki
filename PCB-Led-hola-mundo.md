@@ -90,6 +90,8 @@ En la parte inferior, abrir las patas del led para que no se salga
 
 ### Paso 5: Insertar la resistencia
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-05-1.jpg)
+
 ### Paso 6: Cortar las patas y meterlas en las canaletas
 
 ### Paso 7: Dar tres puntos de soldadura
