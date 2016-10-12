@@ -1,4 +1,5 @@
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-04.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-2.png)
 
 ## Repositorio
 
