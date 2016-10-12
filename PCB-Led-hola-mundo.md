@@ -135,7 +135,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Printable Circuit Board](https://www.youmagine.com/designs/ultimaker-heated-bed-mosfet-relay-hack-v2), by Jonathan Bischof
 
 ## Noticias
-* **11/Oct/2016**: Añadida la pieza a esta wiki
+* **12/Oct/2016**: Añadida la pieza a esta wiki
 
 
 
