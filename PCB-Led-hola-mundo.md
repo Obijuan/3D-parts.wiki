@@ -60,6 +60,11 @@ Si observamos la **placa** impresa por la **parte inferior**, vemos la **canalet
 
 Introducimos la **chicheta** por los **taladros de la parte superior** y presionamos ligeramente hasta que atraviese la capa de plástico y aparezca por la **parte inferior**
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-02-3.jpg)
+
+Repetimos la operación con los **6 taladros** que hay. Todos se deben ver desde la parte inferior
+
+
 ### Paso 3: 
 
 ## Autor
