@@ -25,7 +25,7 @@ La placa está dieñada en [FreeCAD](http://www.freecadweb.org/). En la parte in
 
 ## Fotos
 
-| [Album de fotos en G+]()   |           |
+| [Album de fotos en G+](https://goo.gl/photos/fY78beWMbkRVQ1nt7)   |           |
 |------------|----------|
 | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-1.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-3.png|width=300px]] |      
 | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-08-1.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-08-2.jpg|width=300px]] |    
