@@ -68,9 +68,11 @@ Repetimos la operación con los **6 taladros** que hay. Todos se deben ver desde
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-03-1.jpg)
 
-Introducir el **conector** acodado de 2 pines a **presión**. Se mete con los dedos, sin ejercer demasiada presión. Los **pines debe sobresalir** por la parte inferior (dentro de la canaleta). Al darle la vuelta el conector no se debería caer. Debe estar empotrado en su hueco
+Introducir el **conector** acodado de 2 pines a **presión**. Se mete con los dedos, sin ejercer demasiada presión. 
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-03-2.jpg)
+
+Los **pines debe sobresalir** por la parte inferior (dentro de la canaleta). Al darle la vuelta el conector no se debería caer. Debe estar empotrado en su hueco
 
 ### Paso 4: Insertar el led de 3mm
 
