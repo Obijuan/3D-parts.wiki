@@ -2,7 +2,7 @@
 
 ## Repositorio
 
-[Github repo](https://github.com/Obijuan/3D-parts/tree/master/2011-10-11-printable-led-pcb)
+[Github repo](https://github.com/Obijuan/3D-parts/tree/master/2016-10-11-printable-led-pcb)
 
 ## Introducción
 
@@ -16,10 +16,10 @@ La placa está dieñada en [FreeCAD](http://www.freecadweb.org/). En la parte in
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| [pcb-led.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/pcb-led.fcstd) | Fichero fuente, en **FreeCAD**  |
-| [pcb-led.stl](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/stl/pcb-led.stl) | PCB para imprimir.  **STL** |
-| [pcb-led.step](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/step/pcb-led.step) | PCB. **STEP** |
-| [pcb-led-with-components.step](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/step/pcb-led-with-components.step) | PCB con componentes. **STEP** |
+| [pcb-led.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/pcb-led.fcstd) | Fichero fuente, en **FreeCAD**  |
+| [pcb-led.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/stl/pcb-led.stl) | PCB para imprimir.  **STL** |
+| [pcb-led.step](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/step/pcb-led.step) | PCB. **STEP** |
+| [pcb-led-with-components.step](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/step/pcb-led-with-components.step) | PCB con componentes. **STEP** |
 
 ## Fotos
 
@@ -33,7 +33,7 @@ La placa está dieñada en [FreeCAD](http://www.freecadweb.org/). En la parte in
 
 ### Paso 1: Componentes necesarios
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-01.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-01.jpg)
 
 Necesitamos los siguientes **componentes**:
 
@@ -52,69 +52,69 @@ Necesitamos los siguientes **componentes**:
 
 ### Paso 2: Repasar los taladros con la chincheta
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-02.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-02.jpg)
 
 Si observamos la **placa** impresa por la **parte inferior**, vemos la **canaleta** pero **no los taladros**. Esto es porque hay una capa muy fina de plástico (0.2mm) necesaria para que la canaleta se imprima bien. Usaremos una **chincheta** para **repasar estos taladros**
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-02-2.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-02-2.jpg)
 
 Introducimos la **chicheta** por los **taladros de la parte superior** y presionamos ligeramente hasta que atraviese la capa de plástico y aparezca por la **parte inferior**
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-02-3.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-02-3.jpg)
 
 Repetimos la operación con los **6 taladros** que hay. Todos se deben ver desde la parte inferior
 
 ### Paso 3: Insertar el conector de 2 pines
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-03-1.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-03-1.jpg)
 
 Introducir el **conector** acodado de 2 pines a **presión**. Se mete con los dedos, sin ejercer demasiada presión. 
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-03-2.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-03-2.jpg)
 
 Los **pines debe sobresalir** por la parte inferior (dentro de la canaleta). Al darle la vuelta el conector no se debería caer. Debe estar empotrado en su hueco
 
 ### Paso 4: Insertar el led de 3mm
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-04-1.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-04-1.jpg)
 
 Insertamos el led de 3mm en su hueco. **¡Cuidado con la polaridad!** ¡**La pata más larga** es la que se pone **más cerca del conector**!
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-04-2.png)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-04-2.png)
 
 En la imagen se ha marcado con un **+** la posición de la **pata más larga**
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-04-3.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-04-3.jpg)
 
 En la parte inferior, abrir las patas del led para que no se salga
 
 ### Paso 5: Insertar la resistencia
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-05-1.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-05-1.jpg)
 
 Meter la resistencia en su hueco. Da igual la orientación de las patas
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-05-2.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-05-2.jpg)
 
 En la parte inferior, abrir las patas para que la resistencia no se caiga
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-05-3.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-05-3.jpg)
 
 ### Paso 6: Cortar las patas y meterlas en las canaletas
 
 Con unos **alicates de puntas afiladas** se cortan las patas de los componentes, desde la parte inferior. Hay que hacer que tengan una longitud suficiente para llegar con ellas al pin donde van conectadas
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-06-1.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-06-1.jpg)
 
 Doblar las patas para que queden dentro de las canaletas
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-06-2.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-06-2.jpg)
 
 ### Paso 7: Dar tres puntos de soldadura
 
 Usa un **soldador** para unir con estaño las patas, en los tres puntos indicados. No tocas las paredes de las canaletas para no derretir el plástico
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-07-1.png)
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-07-1.png)
 
 ### Paso 8: ¡Listo! Conectar a la placa
 
