@@ -43,13 +43,16 @@ Necesitamos los siguientes **componentes**:
 * **PCB impreso en 3D** (Fichero pcb-led.stl)
 * Una **chincheta**
 
-Parámetros usados en las pruebas de impresión de la placa:
+**Parámetros** usados en las pruebas de impresión de la placa:
 * **Altura de capa**: 0.2mm
 * **Velocidad**: 40mm/s (Al ser una pieza pequeña, mejor que vaya lento)
 * **Laminador**: Cura 15.04.6
 * **Impresora**: Prusa i3
 * **Tiempo total de impresión**: 5 minutos
 
+### Paso 2: Repasar los taladros con la chincheta
+
+### Paso 3: 
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
