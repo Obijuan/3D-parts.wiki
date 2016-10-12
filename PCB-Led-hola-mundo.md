@@ -8,7 +8,7 @@
 
 **Circuito** con un led "hola mundo" montado sobre **una placa de circuito impresa imprimible en 3D**. Es una idea creada por **Jonathan Bischof**, donde ha redefinido el concepto **PCB** a [Printable Circuit Board](https://www.youmagine.com/designs/ultimaker-heated-bed-mosfet-relay-hack-v2) :-)  
 
-Para explorar esta idea, he comenzado por crear esta **placa con un led "hola mundo"**, se conecta directamente a los pines G y 13 de las llacas [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno), o cualquiera compatible con Arduino.
+Para explorar esta idea, he comenzado por crear esta **placa con un led "hola mundo"**, se conecta directamente a los **pines G y 13** de las llacas [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno), o cualquiera compatible con Arduino.
 
 La placa está dieñada en [FreeCAD](http://www.freecadweb.org/). En la parte inferior tiene una **canaletas** para doblar la patas de los componentes y hacer la soldadura. En la superior, están los **huecos para insertar los componentes**
 
