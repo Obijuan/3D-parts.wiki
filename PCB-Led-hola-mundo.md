@@ -35,6 +35,14 @@ La placa está dieñada en [FreeCAD](http://www.freecadweb.org/). En la parte in
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-01.jpg)
 
+Necesitamos los siguientes **componentes**:
+
+* 1 **Resistencia** entre 260ohm - 1K, de 1/4w
+* 1 **Led** de 3mm
+* **Conector** macho acodado de 2 pines. Paso 2.54mm
+* **PCB impreso en 3D** (Fichero pcb-led.stl)
+* Una **chincheta**
+
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
 ## Licencia
