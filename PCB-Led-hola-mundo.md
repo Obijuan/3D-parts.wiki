@@ -106,6 +106,10 @@ Con unos **alicates de puntas afiladas** se cortan las patas de los componentes,
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-06-1.jpg)
 
+Doblar las patas para que queden dentro de las canaletas
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-06-2.jpg)
+
 ### Paso 7: Dar tres puntos de soldadura
 
 ### Paso 8: ¡Listo! Conectar a la placa
