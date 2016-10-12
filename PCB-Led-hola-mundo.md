@@ -118,11 +118,19 @@ Usa un **soldador** para unir con estaño las patas, en los tres puntos indicado
 
 ### Paso 8: ¡Listo! Conectar a la placa
 
+Conectando el circuito en la [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-08-1.png)
+
+Conexión a una placa [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-08-2.jpg)
+
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
 ## Licencia
 
-![]()
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/attribution-share-alike-creative-commons-license.png)
 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -133,6 +141,8 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Pieza en Youmagine]()
 * [Freecad](http://www.freecadweb.org/)
 * [Printable Circuit Board](https://www.youmagine.com/designs/ultimaker-heated-bed-mosfet-relay-hack-v2), by Jonathan Bischof
+* [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)
 
 ## Noticias
 * **12/Oct/2016**: Añadida la pieza a esta wiki
