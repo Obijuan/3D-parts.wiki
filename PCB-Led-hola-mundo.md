@@ -80,6 +80,8 @@ Los **pines debe sobresalir** por la parte inferior (dentro de la canaleta). Al 
 
 Insertamos el led de 3mm en su hueco. **¡Cuidado con la polaridad!** ¡**La pata más larga** es la que se pone **más cerca del conector**!
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2011-10-11-printable-led-pcb/images/pcb-led-mounting-04-2.png)
+
 ### Paso 5: Insertar la resistencia
 
 ### Paso 6: Cortar las patas y meterlas en las canaletas
