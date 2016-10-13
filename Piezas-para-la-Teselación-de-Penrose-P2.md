@@ -82,7 +82,7 @@ Para hacerlo más atractivo, existe la posibilidad de que las piezas *tengan tex
 
 Modificaremos el texto de la pieza Cometa. La modificación para el dardo es similar. Hay que **seguir los siguientes pasos**:
 
-* **Paso 1**: Bajar el fichero con las fuentes de las letras: [OpenSans-Bold.ttf](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/Open_Sans/OpenSans-Bold.ttf)
+* **Paso 1**: Bajar el fichero con el tipo de letra: [OpenSans-Bold.ttf](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/Open_Sans/OpenSans-Bold.ttf)
 
 * **Paso 2**: Bajar y abrir en FreeCAD el fichero [P2-Penrose-40mm-RetoOSHWdem.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/P2-Penrose-40mm-RetoOSHWdem.fcstd)
 
@@ -90,8 +90,9 @@ Modificaremos el texto de la pieza Cometa. La modificación para el dardo es sim
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/text-change-1.png)
 
-* **Paso 4**
+* **Paso 4**: En la parte inferior, en la pestaña data, Seleccionar la propiedad Font file. Pinchar en los puntos de la derecha para cargar el fichero con el tipo de letra
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/text-change-2.png)
 
 ## Descargas
 
