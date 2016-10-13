@@ -101,6 +101,8 @@ Las piezas son paramétricas, pero se han generado **los STLs de dos conjuntos**
 | [P2-Penrose-40mm-RetoOSHWdem.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/P2-Penrose-40mm-RetoOSHWdem.fcstd) | Fichero fuente con las piezas propuestas (con texto y sin texto) para el Reto de la OSHWDem 2016
 | [RetoOSHW-cometa-30mm-texto-demo.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/RetoOSHW-cometa-30mm-texto-demo.stl) | Conjunto 1: Pieza Cometa de 30mm de lado. Texto de demo. STL para imprimir |
 | [RetoOSHW-dardo-30mm-texto-demo.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/RetoOSHW-dardo-30mm-texto-demo.stl) | Conjunto 1: Pieza Dardo de 30mm de lado. Texto de demo. STL para imprimir |
+| [RetoOSHW-cometa-40mm-texto-demo.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/RetoOSHW-cometa-40mm-texto-demo.stl) | Conjunto 2: Pieza Cometa de 40mm de lado. Texto de demo. STL para imprimir |
+| [RetoOSHW-dardo-40mm-texto-demo.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/RetoOSHW-dardo-40mm-texto-demo.stl) | Conjunto 2: Pieza Dardo de 40mm de lado. Texto de demo. STL para imprimir |
 
 También se han generado los **ficheros en step**, de los conjuntos de piezas 1 y 2, para poder verlas con cualquier herramienta de CAD:
 
@@ -110,7 +112,6 @@ También se han generado los **ficheros en step**, de los conjuntos de piezas 1 
 | [Set1-dart-30mm.step](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/step/Set1-dart-30mm.step) | Conjunto 1: Pieza Flecha de 30mm de lado. STEP |
 | [Set2-kite-40mm.step](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/step/Set2-kite-40mm.step) | Conjunto 2: Pieza Cometa de 40mm de lado. STEP  |
 | [Set2-dart-40mm.step](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/step/Set2-dart-40mm.step) | Conjunto 2: Pieza Flecha de 40mm de lado. STEP  |
-
 
 ## Fotos
 
