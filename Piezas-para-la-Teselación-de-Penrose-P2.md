@@ -68,6 +68,12 @@ Las **casillas en amarillo** son las que debemos cambiar para modificar los par�
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-Penrose-tiling-Kicad-3.png)
 
+## Piezas con texto
+
+La **teselación aperiódica de Penrose** se ha propuesto como **candidata para el reto** de la [OSHWDEM 2016](https://oshwdem.org/2016/08/oshwdem-2016-a-coruna/), celebrado todos los años en Coruña. La idea es **crear la mayor teselación P2 de Penrose jamas impresa**, haciendo que la comunidad [Clonewars](http://www.reprap.org/wiki/Proyecto_Clone_Wars) imprima la mayor cantidad de ellas, de forma distribuida.
+
+Para hacerlo más atractivo, existe la posibilidad de que las piezas *tengan texto en su interior*. Así, los participantes pueden **personalizarlas**, poniendo sus iniciales, nombre de su impresora, o lo que quieran. Y una vez montado el mosaico, podrán reconocer sus contribuciones
+
 
 ## Descargas
 
