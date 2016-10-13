@@ -94,6 +94,13 @@ Las piezas son paramétricas, pero se han generado **los STLs de dos conjuntos**
 | [Set-2-kite-40mm-side.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/Set-2-kite-40mm-side.stl) | Conjunto 2: Pieza Cometa de 40mm de lado. STL para imprimir |
 | [Set-2-dart-40mm-side.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/Set-2-dart-40mm-side.stl) | Conjunto 2: Pieza Flecha de 40mm de lado. STL para imprimir |
 
+**Piezas con texto, propuestas para el reto OSHWDem 2016**
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| [P2-Penrose-40mm-RetoOSHWdem.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/P2-Penrose-40mm-RetoOSHWdem.fcstd) | Fichero fuente con las piezas propuestas (con texto y sin texto) para el Reto de la OSHWDem 2016
+| []() |  |
+
 También se han generado los **ficheros en step**, de los conjuntos de piezas 1 y 2, para poder verlas con cualquier herramienta de CAD:
 
 | Fichero       | Descripción |
