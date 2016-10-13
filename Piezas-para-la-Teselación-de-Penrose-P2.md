@@ -98,6 +98,16 @@ Modificaremos el texto de la pieza Cometa. La modificación para el dardo es sim
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/text-change-3.png)
 
+* **Paso 6**: Seleccionar la propiedad String (del mismo objeto) y cambiar la cadena "Hola" por otra. Por ejemplo ":-)" :-)
+
+Al darle al enter, se recalculará la pieza y aparecerá el nuevo texto:
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/text-change-4.png)
+
+* **Paso 7**: Opcionalmente, mover el texto por la pieza. Se puede hacer bien cambiando las propiedades de ese objeto con Placement, o bien usando Draft/move
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/text-change-5.png)
+
 ## Descargas
 
 Las piezas son paramétricas, pero se han generado **los STLs de dos conjuntos**: de **30mm** y **40mm** de lado, con el resto de parámetros con sus valores por defecto, listas para imprimir
