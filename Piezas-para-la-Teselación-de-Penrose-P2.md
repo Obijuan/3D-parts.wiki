@@ -99,7 +99,7 @@ Las piezas son paramétricas, pero se han generado **los STLs de dos conjuntos**
 | Fichero       | Descripción |
 | ------------- |-------------|
 | [P2-Penrose-40mm-RetoOSHWdem.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/P2-Penrose-40mm-RetoOSHWdem.fcstd) | Fichero fuente con las piezas propuestas (con texto y sin texto) para el Reto de la OSHWDem 2016
-| []() |  |
+| [RetoOSHW-cometa-30mm-texto-demo.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/stl/RetoOSHW-cometa-30mm-texto-demo.stl) | Conjunto 1: Pieza Cometa de 30mm de lado. Texto de demo. STL para imprimir |
 
 También se han generado los **ficheros en step**, de los conjuntos de piezas 1 y 2, para poder verlas con cualquier herramienta de CAD:
 
