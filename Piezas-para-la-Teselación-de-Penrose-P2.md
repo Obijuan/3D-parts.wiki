@@ -76,8 +76,11 @@ La **teselación aperiódica de Penrose** se ha propuesto como **candidata para 
 
 Para hacerlo más atractivo, existe la posibilidad de que las piezas *tengan texto en su interior*. Así, los participantes pueden **personalizarlas**, poniendo sus iniciales, nombre de su impresora, o lo que quieran. Y una vez montado el mosaico, podrán reconocer sus contribuciones
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-Penrose-tiling-text-demo-1.png)
 
+### Modificando el texto
 
+TODO
 
 ## Descargas
 
