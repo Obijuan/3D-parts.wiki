@@ -90,9 +90,13 @@ Modificaremos el texto de la pieza Cometa. La modificación para el dardo es sim
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/text-change-1.png)
 
-* **Paso 4**: En la parte inferior, en la pestaña data, Seleccionar la propiedad Font file. Pinchar en los puntos de la derecha para cargar el fichero con el tipo de letra
+* **Paso 4**: En la parte inferior, en la pestaña data, Seleccionar la propiedad Font file. Pinchar en los puntos de la derecha
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/text-change-2.png)
+
+* **Paso 5**: Seleccionar el fichero **OpenSans-Bold.ttf** con la tipografía. Pinchar en ok
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/text-change-3.png)
 
 ## Descargas
 
