@@ -162,4 +162,5 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 
 
 ## Noticias
+* **13/Oct/2016**: Añadidas las piezas con Texto de demostración
 * **8/Sep/2016**: Añadida la pieza a esta wiki
