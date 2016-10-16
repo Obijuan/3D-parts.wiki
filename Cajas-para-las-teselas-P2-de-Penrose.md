@@ -6,7 +6,7 @@
 
 ## Introducción
 
-Cajas paramétricas para almacenar [las teselas P2 de Penrose](https://github.com/Obijuan/3D-parts/wiki/Piezas-para-la-Teselaci%C3%B3n-de-Penrose-P2), tanto las **cometas** como las **flechas**
+Cajas paramétricas para almacenar [las teselas P2 de Penrose](https://github.com/Obijuan/3D-parts/wiki/Piezas-para-la-Teselaci%C3%B3n-de-Penrose-P2), tanto las **cometas** como las **flechas**. Diseñadas en [Freecad](http://www.freecadweb.org/)
 
 ## Descargas
 
