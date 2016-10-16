@@ -13,7 +13,7 @@ Cajas paramétricas para almacenar [las teselas P2 de Penrose](https://github.co
 | Fichero       | Descripción |
 | ------------- |-------------|
 | [Penrose-P2-tiles-box.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/Penrose-P2-tiles-box.fcstd) | Fichero fuente, en **FreeCAD**  |
-| [Penrose-P2-Kite-box.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/stl/Penrose-P2-Kite-box.stl). Caja para 10 teselas tipo cometa. **STL** |
+| [Penrose-P2-Kite-box.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/stl/Penrose-P2-Kite-box.stl) | Caja para 10 teselas tipo cometa. **STL** |
 | [Penrose-P2-Kite-cover.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/stl/Penrose-P2-Kite-cover.stl) | Tapa para la caja de las piezas cometa. **STL** |
 | [Penrose-P2-Dart-box.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/stl/Penrose-P2-Dart-box.stl) | Caja para 10 teselas tipo flecha. **STL** |
 | [Penrose-P2-Dart-cover.stl](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/stl/Penrose-P2-Dart-cover.stl) | Tapa para la caja de las piezas flecha. **STL** |
