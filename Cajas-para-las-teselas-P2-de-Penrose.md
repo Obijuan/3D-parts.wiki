@@ -30,9 +30,11 @@ Ficheros en **STEP** para poder abrir las piezas con otros programas de CAD:
 
 ## Fotos
 
-| [Album de fotos en G+]()   |           |
+| [Album de fotos en Google](https://goo.gl/photos/UHB3e9SoxQ6DFvDS8)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] |      
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-1.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-2.png|width=300px]] | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-3.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-4.jpg|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-5.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-6.jpg|width=300px]] |     
 
 ## Generando cajas para diferente número de piezas
 
