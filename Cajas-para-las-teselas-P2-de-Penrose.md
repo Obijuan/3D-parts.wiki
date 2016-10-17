@@ -22,10 +22,10 @@ Ficheros en **STEP** para poder abrir las piezas con otros programas de CAD:
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | Caja para 10 teselas tipo cometa. **STEP** |
-| []() | Tapa para la caja de las piezas cometa. **STEP** |
-| []() | Caja para 10 teselas tipo flecha. **STEP** |
-| []() | Tapa para la caja de las piezas flecha. **STEP** |
+| [Kite-box.step](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/step/Kite-box.step) | Caja para 10 teselas tipo cometa. **STEP** |
+| [Kite-cover.step](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/step/Kite-cover.step) | Tapa para la caja de las piezas cometa. **STEP** |
+| [Dart-box.step](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/step/Dart-box.step) | Caja para 10 teselas tipo flecha. **STEP** |
+| [Dart-cover.step](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/step/Dart-cover.step) | Tapa para la caja de las piezas flecha. **STEP** |
 
 
 ## Fotos
