@@ -38,6 +38,31 @@ Ficheros en **STEP** para poder abrir las piezas con otros programas de CAD:
 
 ## Generando cajas para diferente número de piezas
 
+La caja es **paramétrica**. Se ha definido el **parámetro QTY** que indica la **capacidad de la caja en teselas**. Por defecto es de **10**. Si queremos hacer cajas más grandes o más pequeñas tenemos que **seguir estos pasos**:
+
+### Paso 1: Abrir el fichero en Freecad
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-7.png)
+
+### Paso 2: Mostrar el contenido de la carpeta printing Plate
+
+En la parte de la izquierda, **ocultar la carpeta Assembly** dándole al espacio. Seleccionar la **carpeta Printing-Plate**, mostrarla (pulsando espacio) y centrar la vista
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-8.png)
+
+### Paso 3: Mostrar la hoja de parámetros
+
+Pincha en el elemento **Parameters**, en el árbol de la izquierda y luego en **Windows/Tile** para recolocar las ventanas. Ahora veremos la hoja de cálculo con el **parámetro QTY** y nuestras piezas:
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-9.png)
+
+### Paso 4: Cambiar el parámetro QTY
+
+En la hoja de calculo, ya podemos dar el valor que queramos al **parámetro QTY**, que indica **la capacidad de la caja en número de teselas**. Por defecto está a 10. Poner el número que se quiera, por ejemplo 5:
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-10.png)
+
+**¡Ya tenemos nuestras nuevas piezas generadas y listas para imprimir!**
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
