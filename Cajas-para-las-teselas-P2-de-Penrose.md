@@ -68,7 +68,7 @@ En la hoja de calculo, ya podemos dar el valor que queramos al **parámetro QTY*
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
 ## Licencia
 
-![]()
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/attribution-share-alike-creative-commons-license.png)
 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -78,7 +78,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Teselas P2 de Penrose, imprimibles](https://github.com/Obijuan/3D-parts/wiki/Piezas-para-la-Teselaci%C3%B3n-de-Penrose-P2)
 
 ## Noticias
-* **16/Oct/2016**: Añadida la pieza a esta wiki
+* **17/Oct/2016**: Añadida la pieza a esta wiki
 
 
 
