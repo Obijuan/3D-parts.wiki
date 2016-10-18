@@ -35,6 +35,7 @@ Los diseños anteriores están publicados [en esta wiki](http://www.iearobotics.
 [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Noticias
+*  **18/Oct/2016**: Alhambra-led printable board added
 *  **12/Oct/2016**: PCB led "hola mundo"
 *  **09/Oct/2016**: Mini Porrón
 *  **06/Oct/2016**: Carcasa para placa con display de 7 segmentos
