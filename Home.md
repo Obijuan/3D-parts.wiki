@@ -38,6 +38,7 @@ Los diseños anteriores están publicados [en esta wiki](http://www.iearobotics.
 [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Noticias
+*  **29/Oct/2016**: Añadidas las contribuciones a Tecnolab - La Rueca: Teselas y llaveros
 *  **18/Oct/2016**: Alhambra-led printable board added
 *  **12/Oct/2016**: PCB led "hola mundo"
 *  **09/Oct/2016**: Mini Porrón
