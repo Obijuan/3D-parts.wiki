@@ -1,5 +1,10 @@
 ## Mis diseños imprimibles en 3D
 
+| [Modelo 3D del domo geodésico](https://github.com/TecnoLab/domocraft/wiki) |      |
+|------|------|
+| [[https://github.com/Obijuan/3D-parts/raw/master/wiki/domo-01.png|width=300px]]  |
+
+
 | [Teselas de Penrose TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Teselas-de-Penrose-Tecnolab) | [Llaveros de TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Llaveros-de-Tecnolab---La-Rueca)  |
 |-----|---|
 | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca/images/Teselas-penrose-Tecnolab-1.jpg|width=300px]] | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/images/llavero-simple-4.jpg|width=300px]] | 
