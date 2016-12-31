@@ -2,9 +2,7 @@
 
 | [Icosaedro Gigante](https://github.com/TecnoLab/Objetos-3D/wiki/Icosaedro-gigante) |   [Modelo 3D del domo geodésico](https://github.com/TecnoLab/domocraft/wiki)   |
 |------|------|
-| [[https://github.com/Obijuan/3D-parts/raw/master/wiki/icosaedro-foto-02.png|width=300px]  | [[https://github.com/Obijuan/3D-parts/raw/master/wiki/domo-01.png|width=300px]] |
-
-
+| [[https://github.com/Obijuan/3D-parts/raw/master/wiki/icosaedro-foto-02.png|width=300px]] | [[https://github.com/Obijuan/3D-parts/raw/master/wiki/domo-01.png|width=300px]] |
 
 | [Teselas de Penrose TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Teselas-de-Penrose-Tecnolab) | [Llaveros de TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Llaveros-de-Tecnolab---La-Rueca)  |
 |-----|---|
