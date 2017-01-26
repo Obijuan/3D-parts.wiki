@@ -10,6 +10,8 @@ Soporte para apoyar los servos **Futaba 3003** sobre una mesa y poder posicionar
 
 Se han desarrollado para **mover servos** desde la placa con FPGA [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), y tener una **representación mecánica** de los bits generados en los circuitos digitales de la FPGA. Aunque este soporte es independiente de esta aplicación, y se puede usar con otros propósitos, claro :-)
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-02.jpg)
+
 ## Características
 
 TODO
