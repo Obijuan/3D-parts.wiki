@@ -2,10 +2,13 @@
 
 ## Repositorio
 
-[Github repo]()
+[Github repo](https://github.com/Obijuan/3D-parts/tree/master/2017-10-21-Servo-support)
 
 ## Introducción
 
+Soporte para apoyar los servos **Futaba 3003** sobre una mesa y poder posicionar su eje **sin que el servo se mueva o caiga**
+
+Se han desarrollado para **mover servos** desde la placa con FPGA [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), y tener una **representación mecánica** de los bits generados en los circuitos digitales de la FPGA. Aunque este soporte es independiente de esta aplicación, y se puede usar con otros propósitos, claro :-)
 
 
 ## Descargas
