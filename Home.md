@@ -1,6 +1,6 @@
 ## Mis diseños imprimibles en 3D
 
-| Soporte para Futaba 3003  | [Soporte para Icezum Alhambra](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/wiki)   |
+| [Soporte para Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003)  | [Soporte para Icezum Alhambra](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/wiki)   |
 |----|----|
 |    | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-01.jpg|width=300px]]   |
 
