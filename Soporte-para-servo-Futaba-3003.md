@@ -14,7 +14,13 @@ Se han desarrollado para **mover servos** desde la placa con FPGA [Icezum Alhamb
 
 ## Características
 
-El soporte tiene las paredes verticales del alojamiento en forma de *cuña*, con una pendiente muy ligera, para que el servo se quede encajado perfectamente, ejerciendo presión ligeramente
+El soporte tiene las paredes verticales del alojamiento en forma de **cuña**, con una pendiente muy ligera, para que el servo se quede **encajado perfectamente**.
+
+
+foto
+
+
+, ejerciendo presión ligeramente al introducirlo
 
 foto
 
