@@ -22,6 +22,10 @@ El servo se introduciendo ejerciendo una ligera presión. Una vez encajado, **no
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-05.jpg)
 
+La pieza está diseñada con la **herramienta libre** [Freecad](http://www.freecadweb.org/)
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-03.jpg)
+
 ## Descargas
 
 | Fichero       | Descripción |
