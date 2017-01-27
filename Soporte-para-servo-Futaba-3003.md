@@ -40,6 +40,10 @@ La pieza está diseñada con la **herramienta libre** [Freecad](http://www.freec
 
 [![Click to see the youtube video](http://img.youtube.com/vi/nDwp1yzsIDE/0.jpg)](https://www.youtube.com/watch?v=nDwp1yzsIDE)
 
+* Prubas del soporte con la FPGA de la Icezum Alhambra
+
+[![Click to see the youtube video](http://img.youtube.com/vi/8SKXPA_eghE/0.jpg)](https://www.youtube.com/watch?v=8SKXPA_eghE)
+
 ## Fotos
 
 | [Album de fotos en Google](https://goo.gl/photos/ECkkC5wFDqgfm4Vr5)   |           |
