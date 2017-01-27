@@ -20,7 +20,7 @@ El soporte tiene las paredes verticales del alojamiento en forma de **cuña**, c
 
 El servo se introduciendo ejerciendo una ligera presión. Una vez encajado, **no se cae** aunque se ponga **boca abajo**
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-05.png)
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-05.jpg)
 
 ## Descargas
 
