@@ -32,7 +32,7 @@ La pieza está diseñada con la **herramienta libre** [Freecad](http://www.freec
 | ------------- |-------------|
 | [servo_support.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/servo_support.fcstd) | Fichero fuente, en **FreeCAD**  |
 | [servo-support.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/stl/servo-support.stl) | Fichero para imprimir. Formato **STL** |
-| [](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/step/servo-support.step) | Fichero en formato **STEP** |
+| [servo-support.step](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/step/servo-support.step) | Fichero en formato **STEP** |
 
 ## Vídeos
 
