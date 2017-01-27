@@ -36,7 +36,9 @@ La pieza está diseñada con la **herramienta libre** [Freecad](http://www.freec
 
 ## Vídeos
 
-TODO
+* Colocando el servo sobre el soporte:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/nDwp1yzsIDE/0.jpg)](https://www.youtube.com/watch?v=nDwp1yzsIDE)
 
 ## Fotos
 
