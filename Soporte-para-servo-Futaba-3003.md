@@ -58,8 +58,9 @@ El circuito hace que el servo se vaya a dos posiciones separadas por 180 grados,
 
 | [Album de fotos en Google](https://goo.gl/photos/ECkkC5wFDqgfm4Vr5)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] | 
-| [[|width=300px]]     | [[|width=300px]] | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-06.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-07.jpg|width=300px]] | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-08.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-09.jpg|width=300px]] | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-10.jpg|width=300px]]     |  | 
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
