@@ -42,6 +42,7 @@ El circuito hace que el servo se vaya a dos posiciones separadas por 180 grados,
 | [servo_support.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/servo_support.fcstd) | Fichero fuente, en **FreeCAD**  |
 | [servo-support.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/stl/servo-support.stl) | Fichero para imprimir. Formato **STL** |
 | [servo-support.step](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/step/servo-support.step) | Fichero en formato **STEP** |
+| [servo-support-test1.ice](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/test/servo-support-test1.ice) | Ejemplo Hola mundo para probar el servo en Icestudio 0.3-beta2 |
 
 ## Vídeos
 
