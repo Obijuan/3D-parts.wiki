@@ -73,9 +73,9 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 ## Enlaces
 * [Pieza en Youmagine]()
 * [Freecad](http://www.freecadweb.org/)
-* Icezum Alhambra
-* Alhambra-button
+* [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Alhambra-button](https://github.com/PCBPrints/Alhambra-button/wiki)
 
 
 ## Noticias
-* **26/Ene/2017**: Añadida la pieza a esta wiki
+* **28/Ene/2017**: Añadida la pieza a esta wiki
