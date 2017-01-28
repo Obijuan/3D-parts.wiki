@@ -71,7 +71,7 @@ El circuito hace que el servo se vaya a dos posiciones separadas por 180 grados,
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/futaba-3003-servo-support)
 * [Freecad](http://www.freecadweb.org/)
 * [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * [Alhambra-button](https://github.com/PCBPrints/Alhambra-button/wiki)
