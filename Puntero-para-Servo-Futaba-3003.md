@@ -60,7 +60,7 @@ Y así la parte superior. Es necesario poner los dos tornillos así para que la 
 
 [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-06.jpg|width=500px]]
 
-### Paso 4: Atornillar los tornillos
+### Paso 4: Apretar los tornillos
 
 TODO
 
