@@ -22,7 +22,7 @@ Se ha creado para conectarse a la **corona circular** que viene por defecto colo
 
 ## Moviendo un servo con la Icezum Alhambra
 
-Usaremos [Icestudio](https://github.com/FPGAwars/icestudio) **0.3** (beta3) para hacer un ejemplo "hola mundo" para mover el servo. El ejemplo se encuentra en este fichero: []()
+Usaremos [Icestudio](https://github.com/FPGAwars/icestudio) **0.3** (beta3) para hacer un ejemplo "hola mundo" para mover el servo. El ejemplo se encuentra en este fichero: [Servo-pointer-test1.ice](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/test/Servo-pointer-test1.ice)
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-horn-04.png)
 
