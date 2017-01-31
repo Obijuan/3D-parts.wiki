@@ -48,6 +48,19 @@ Asegurarse de que los **taladros** de la pieza y los de la **corona** están **a
 
 [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-03.jpg|width=500px]]
 
+### Paso 3: Colocar los dos tornillos y apretarlos ligeramente
+TODO
+
+### Paso 4: Atornillar los tornillos
+
+TODO
+
+### Paso 5: Cortar los sobrantes de los tornillos
+
+TODO
+
+### Paso 6: Colocar el puntero en el servo
+
 TODO
 
 ## Descargas
