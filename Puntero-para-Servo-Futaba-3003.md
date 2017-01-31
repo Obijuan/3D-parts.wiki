@@ -24,7 +24,7 @@ Se ha creado para conectarse a la **corona circular** que viene por defecto colo
 
 Usaremos [Icestudio](https://github.com/FPGAwars/icestudio) **0.3** (beta3) para hacer un ejemplo "hola mundo" para mover el servo. El ejemplo se encuentra en este fichero: []()
 
-![]()
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-horn-04.png)
 
 El circuito hace que el servo se vaya a dos posiciones separadas por 180 grados, según que su entrada sea 0 ó 1. Al apretar el botón se va a una posición, y al soltarlo a otra
 
