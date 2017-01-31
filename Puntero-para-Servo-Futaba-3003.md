@@ -42,6 +42,11 @@ Pasos a seguir para el montaje del puntero:
 
 ### Paso 2: Colocar la corona del servo en el hueco de la pieza
 
+[[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-02.jpg|width=500px]]
+
+Asegurarse de que los **taladros** de la pieza y los de la **corona** están **alineado** y que pasa la luz a través de ellos. Esta es la pieza con la corona vista desde el otro lado
+
+TODO
 
 ## Descargas
 
