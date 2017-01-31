@@ -36,9 +36,11 @@ Pasos a seguir para el montaje del puntero:
 
 [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-01.jpg|width=500px]]
 
-* Pieza del puntero impresa en 3D
-* Corona circular del servo (Viene con el servo)
-* 2 tornillos rosca chapa (vienen con el servo)
+* Pieza del **puntero** impresa en 3D
+* **Corona** circular del servo (Viene con el servo)
+* **2 tornillos** rosca chapa (vienen con el servo)
+
+### Paso 2: Colocar la corona del servo en el hueco de la pieza
 
 
 ## Descargas
