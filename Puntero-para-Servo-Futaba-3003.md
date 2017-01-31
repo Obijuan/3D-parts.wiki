@@ -12,5 +12,63 @@ Se han desarrollado para **mover servos** desde la placa con FPGA [Icezum Alhamb
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-horn-02.jpg)
 
+## Características
+
+La pieza está diseñada con la **herramienta libre** [Freecad](http://www.freecadweb.org/)
+
+![]()
+
+## Moviendo un servo con la Icezum Alhambra
+
+Usaremos [Icestudio](https://github.com/FPGAwars/icestudio) **0.3** (beta3) para hacer un ejemplo "hola mundo" para mover el servo. El ejemplo se encuentra en este fichero: []()
+
+![]()
+
+El circuito hace que el servo se vaya a dos posiciones separadas por 180 grados, según que su entrada sea 0 ó 1. Al apretar el botón se va a una posición, y al soltarlo a otra
+
+## Montaje
+
+TODO
+
+## Descargas
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| []() | Fichero fuente, en **FreeCAD**  |
+| []() | Fichero para imprimir. Formato **STL** |
+| []() | Fichero en formato **STEP** |
+| []() | Ejemplo Hola mundo para probar el servo en Icestudio 0.3-beta3 |
+
+## Vídeos
+
+* Pruebas del soporte moviendo el servo con la FPGA de la Icezum Alhambra
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+## Fotos
+
+| [Album de fotos en Google]()   |           |
+|------------|----------|
+| [[|width=300px]]     | [[|width=300px]] | 
+| [[|width=300px]]     | [[|width=300px]] | 
+
+## Autor
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+## Licencia
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/attribution-share-alike-creative-commons-license.png)
+
+Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Enlaces
+* [Pieza en Youmagine]()
+* [Freecad](http://www.freecadweb.org/)
+* [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Alhambra-button](https://github.com/PCBPrints/Alhambra-button/wiki)
+* Soporte para servo Futaba 3003
+
+
+## Noticias
+* **31/Ene/2017**: Añadida la pieza a esta wiki
 
 
