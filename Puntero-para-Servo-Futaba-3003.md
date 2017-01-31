@@ -62,7 +62,11 @@ Y así la parte superior. Es necesario poner los dos tornillos así para que la 
 
 ### Paso 4: Apretar los tornillos
 
-TODO
+[[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-07.jpg|width=500px]]
+
+Ahora que los tornillos están alineados los **apretamos**, hasta que **su cabeza toque la corona del servo**. Por la parte superior sólo veremos las dos cabezas:
+
+
 
 ### Paso 5: Cortar los sobrantes de los tornillos
 
