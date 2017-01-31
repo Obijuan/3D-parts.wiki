@@ -32,9 +32,14 @@ El circuito hace que el servo se vaya a dos posiciones separadas por 180 grados,
 
 Pasos a seguir para el montaje del puntero:
 
-### Paso 1: Reunir todos los componentes necesarios
+### Paso 1: Componentes necesarios
 
 [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-01.jpg|width=500px]]
+
+* Pieza del puntero impresa en 3D
+* Corona circular del servo (Viene con el servo)
+* 2 tornillos rosca chapa (vienen con el servo)
+
 
 ## Descargas
 
