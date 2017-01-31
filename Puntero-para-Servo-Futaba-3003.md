@@ -16,7 +16,9 @@ Se han desarrollado para **mover servos** desde la placa con FPGA [Icezum Alhamb
 
 La pieza está diseñada con la **herramienta libre** [Freecad](http://www.freecadweb.org/)
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-horn-03.png). Se ha creado para conectarse a la corona circular que viene por defecto colocada en los Servos Futaba 3003. Se
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-horn-03.png)
+
+Se ha creado para conectarse a la **corona circular** que viene por defecto colocada en los Servos **Futaba 3003**
 
 ## Moviendo un servo con la Icezum Alhambra
 
