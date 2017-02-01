@@ -120,8 +120,8 @@ Por último lo ponemos en la posición que necesitemos para la aplicación que v
 
 | [Album de fotos en Google](https://goo.gl/photos/uCyj3r9qsxbi78S99)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] | 
-| [[|width=300px]]     | [[|width=300px]] | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-picture-1.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-picture-2.jpg|width=300px]] | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-picture-3.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-picture-4.jpg|width=300px]] | 
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
@@ -140,6 +140,6 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 
 
 ## Noticias
-* **31/Ene/2017**: Añadida la pieza a esta wiki
+* **01/Feb/2017**: Añadida la pieza a esta wiki
 
 
