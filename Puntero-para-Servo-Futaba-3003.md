@@ -74,7 +74,18 @@ Por la parte inferior, los tornillos **sobresalen** un centímetro aproximadamen
 
 ### Paso 5: Cortar los sobrantes de los tornillos
 
-TODO
+[[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-10.jpg|width=500px]]
+
+Usamos unos alicantes para cortar los tornillos y que sobresalgan lo menos posible
+
+[[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-11.jpg|width=500px]]
+
+Los alicates de corte tienen que ser grandes, para ejercer mayor fuerza. **¡Cuidado al cortar!** La parte sobrante saldrá disparada. **Usar unas gafas de protección**
+
+Así queda el puntero con los **dos tornillos cortados**:
+
+[[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-12.jpg|width=500px]]
+
 
 ### Paso 6: Colocar el puntero en el servo
 
