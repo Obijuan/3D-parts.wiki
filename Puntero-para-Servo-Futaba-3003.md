@@ -105,9 +105,9 @@ Por último lo ponemos en la posición que necesitemos para la aplicación que v
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | Fichero fuente, en **FreeCAD**  |
-| []() | Fichero para imprimir. Formato **STL** |
-| []() | Fichero en formato **STEP** |
+| [servo-pointer-horn-1.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/servo-pointer-horn-1.fcstd) | Fichero fuente, en **FreeCAD**  |
+| [servo-pointer-horn1-2.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/stl/servo-pointer-horn1-2.stl) | Fichero para imprimir. Formato **STL** |
+| [servo-pointer-horn-1.step](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/step/servo-pointer-horn-1.step) | Fichero en formato **STEP** |
 | []() | Ejemplo Hola mundo para probar el servo en Icestudio 0.3-beta3 |
 
 ## Vídeos
