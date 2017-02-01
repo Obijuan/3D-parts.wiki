@@ -118,7 +118,7 @@ Por último lo ponemos en la posición que necesitemos para la aplicación que v
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://goo.gl/photos/uCyj3r9qsxbi78S99)   |           |
 |------------|----------|
 | [[|width=300px]]     | [[|width=300px]] | 
 | [[|width=300px]]     | [[|width=300px]] | 
