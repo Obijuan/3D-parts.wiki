@@ -112,7 +112,7 @@ Por último lo ponemos en la posición que necesitemos para la aplicación que v
 
 ## Vídeos
 
-* Pruebas del soporte moviendo el servo con la FPGA de la Icezum Alhambra
+* **Pruebas del puntero**, moviendo el servo con la FPGA de la Icezum Alhambra (Vídeo de youtube. Pincha en la imagen para ver el vídeo)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/4BtiAzAIcRc/0.jpg)](https://www.youtube.com/watch?v=4BtiAzAIcRc)
 
