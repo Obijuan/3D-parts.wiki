@@ -50,9 +50,11 @@ Asegurarse de que los **taladros** de la pieza y los de la **corona** están **a
 
 ### Paso 3: Colocar los dos tornillos y apretarlos ligeramente
 
+Primero ponemos un tornillo y lo apretamos ligeramente hasta que **su punta asome por la parte inferior**. 
+
 [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-04.jpg|width=500px]]
 
-Primero ponemos un tornillo y lo apretamos ligeramente hasta que **su punta asome por la parte inferior**. Luego repetimos para el segundo. Esta es como debe quedar por la parte inferior:
+Luego repetimos para el segundo. Así es como debe quedar por la **parte inferior**:
 
 [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-05.jpg|width=500px]]
 
