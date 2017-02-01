@@ -114,7 +114,7 @@ Por último lo ponemos en la posición que necesitemos para la aplicación que v
 
 * Pruebas del soporte moviendo el servo con la FPGA de la Icezum Alhambra
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/4BtiAzAIcRc/0.jpg)](https://www.youtube.com/watch?v=4BtiAzAIcRc)
 
 ## Fotos
 
