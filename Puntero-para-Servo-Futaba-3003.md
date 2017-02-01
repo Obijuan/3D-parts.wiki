@@ -93,7 +93,10 @@ Así queda el puntero con los **dos tornillos cortados**:
 
 ### Paso 6: Colocar el puntero en el servo
 
-TODO
+Ya tenemos nuestro puntero listo. Lo colocamos en el servo y comprobamos que los salientes de los tornillos **no rozan** en ningún momento con el servo. Girar el puntero a izquierda y derecha, con la mano, para asegurarse de que no hay roces
+
+[[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-13.jpg|width=500px]]
+
 
 ## Descargas
 
