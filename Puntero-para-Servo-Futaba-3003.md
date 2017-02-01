@@ -68,6 +68,10 @@ Ahora que los tornillos están alineados los **apretamos**, hasta que **su cabez
 
 [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-08.jpg|width=500px]]
 
+Por la parte inferior, los tornillos **sobresalen** un centímetro aproximadamente
+
+[[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-09.jpg|width=500px]]
+
 ### Paso 5: Cortar los sobrantes de los tornillos
 
 TODO
