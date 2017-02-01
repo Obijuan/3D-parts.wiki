@@ -97,6 +97,9 @@ Ya tenemos nuestro puntero listo. Lo colocamos en el servo y comprobamos que los
 
 [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-13.jpg|width=500px]]
 
+Por último lo ponemos en la posición que necesitemos para la aplicación que vayamos a hacer y **atornillamos** el puntero usando el tornillo del eje del servo. **¡Nuestro servo con puntero está listo!**
+
+[[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-mouting-14.jpg|width=500px]]
 
 ## Descargas
 
