@@ -136,8 +136,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Freecad](http://www.freecadweb.org/)
 * [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * [Alhambra-button](https://github.com/PCBPrints/Alhambra-button/wiki)
-* Soporte para servo Futaba 3003
-
+* [Soporte para servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003)
 
 ## Noticias
 * **01/Feb/2017**: Añadida la pieza a esta wiki
