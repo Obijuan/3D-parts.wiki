@@ -22,9 +22,9 @@ Corazones **ya personalizados**, de ejemplo
 | [erce-Juan-heart.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/Merce-Juan-heart.fcstd) | Merce y Juan. Fichero fuente en FreeCAD|
 | [Marce-Martin-heart.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/Marce-Martin-heart.fcstd) | Marce y Martín. Fichero fuente en FreeCAD |
 | [Patri-Ulra-heart.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/Patri-Ulra-heart.fcstd) | Patri y Ulra. Fichero fuente en FreeCAD |
-| []()          | Merce y Juan. Fichero STL para imprimir |
-| []()          |             |
-| []()          |             |
+| [Merce-Juan-heart.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/stl/Merce-Juan-heart.stl) | Merce y Juan. Fichero STL para imprimir |
+| [Marce-martin-heart.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/stl/Marce-martin-heart.stl) | Marce y Martín. Fichero STL para imprimir |
+| [Patri-Ulra-heart.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/stl/Patri-Ulra-heart.stl)| Patri y Ulra. Fichero STL para imprimir  |
 | []()          | Merce y Juan. Fichero STEP|
 | []()          |             |
 | []()          |             |
