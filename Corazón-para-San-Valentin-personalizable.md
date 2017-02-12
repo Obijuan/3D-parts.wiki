@@ -33,8 +33,8 @@ Corazones **ya personalizados**, de ejemplo
 
 | [Album de fotos en Google](https://goo.gl/photos/PKwn2NGRVqMuLbz38)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] |
-| [[|width=300px]]     | [[|width=300px]] | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/images/picture-01.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/images/picture-02.jpg|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/images/picture-03.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/images/picture-05.jpg|width=300px]] | 
 | [[|width=300px]]     | [[|width=300px]] | 
 
 
