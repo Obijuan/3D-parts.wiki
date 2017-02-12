@@ -25,11 +25,9 @@ Corazones **ya personalizados**, de ejemplo
 | [Merce-Juan-heart.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/stl/Merce-Juan-heart.stl) | Merce y Juan. Fichero STL para imprimir |
 | [Marce-martin-heart.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/stl/Marce-martin-heart.stl) | Marce y Martín. Fichero STL para imprimir |
 | [Patri-Ulra-heart.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/stl/Patri-Ulra-heart.stl)| Patri y Ulra. Fichero STL para imprimir  |
-| []()          | Merce y Juan. Fichero STEP|
-| []()          |             |
-| []()          |             |
-
-
+| [Merce-Juan-heart.step](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/step/Merce-Juan-heart.step) | Merce y Juan. Fichero STEP|
+| [Marce-martin-heart.step](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/step/Marce-martin-heart.step) | Marce y Martín. Fichero STEP  |
+| [Patri-Ulra-heart.step](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/step/Patri-Ulra-heart.step) | Patri y Ulra. Fichero STEP |
 
 ## Fotos
 
