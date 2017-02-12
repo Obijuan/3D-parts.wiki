@@ -15,7 +15,7 @@ Corazón para colgante/llavero con texto personalizable. Un buen regalo personal
 | [stl/heart-model.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/stl/heart-model.stl) | Modelo genérico. Fichero para imprimir. Formato **STL** |
 | [heart-model.step](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/step/heart-model.step) | Modelo genérico. Fichero STEP
 
-Corazones ya personalizados, de ejemplo
+Corazones **ya personalizados**, de ejemplo
 
 | Fichero       | Descripción |
 | ------------- |-------------|
