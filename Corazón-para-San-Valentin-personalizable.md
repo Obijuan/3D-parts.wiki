@@ -45,7 +45,7 @@ Corazones **ya personalizados**, de ejemplo
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/san-valentin-s-customized-heart)
 * [Freecad](http://www.freecadweb.org/)
 
 ## Noticias
