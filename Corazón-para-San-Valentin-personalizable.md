@@ -5,14 +5,30 @@
 [Github repo](https://github.com/Obijuan/3D-parts/tree/master/2017-02-12-Customized-san-Valentins-heart)
 
 ## Introducción
-
+Corazón para colgante/llavero con texto personalizable. Un buen regalo personalizado para San Valentin :-)
 
 ## Descargas
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | Fichero fuente, en **FreeCAD**  |
-| []() | Fichero para imprimir. Formato **STL** |
+| [heart-model.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/heart-model.fcstd) | Modelo genérico para modificar los nombres. Fichero fuente, en **FreeCAD** |
+| [stl/heart-model.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/stl/heart-model.stl) | Modelo genérico. Fichero para imprimir. Formato **STL** |
+| [heart-model.step](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/step/heart-model.step) | Modelo genérico. Fichero STEP
+
+Corazones ya personalizados, de ejemplo
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| [erce-Juan-heart.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/Merce-Juan-heart.fcstd) | Merce y Juan. Fichero fuente en FreeCAD|
+| [Marce-Martin-heart.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/Marce-Martin-heart.fcstd) | Marce y Martín. Fichero fuente en FreeCAD |
+| [Patri-Ulra-heart.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/Patri-Ulra-heart.fcstd) | Patri y Ulra. Fichero fuente en FreeCAD |
+| []()          | Merce y Juan. Fichero STL para imprimir |
+| []()          |             |
+| []()          |             |
+| []()          | Merce y Juan. Fichero STEP|
+| []()          |             |
+| []()          |             |
+
 
 
 ## Fotos
