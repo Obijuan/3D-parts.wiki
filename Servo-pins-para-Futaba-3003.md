@@ -17,7 +17,7 @@
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://goo.gl/photos/CUcTrBtwAyhJjxoj9)   |           |
 |------------|----------|
 | [[|width=300px]]     | [[|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] | 
