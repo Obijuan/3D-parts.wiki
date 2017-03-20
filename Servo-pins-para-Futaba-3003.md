@@ -18,7 +18,7 @@ Los **tipo** 1 se imprimen en vertical. Tiene la base circular y son bastante **
 
 ## Parámetros de impresión
 
-Ambos pines se han laminado con **Cura 2.4.0**
+Ambos pines se han laminado con **Cura 2.4.0** y se han impreso en una Prusa con nozzle de 0.4mm, en PLA (base fría)
 
 * **Tipo 1**:  Altura de capa 0.06mm
 * **Tipo 2**:  Altura de capa 0.2mm
