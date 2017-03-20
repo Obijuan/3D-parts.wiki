@@ -14,9 +14,14 @@ Se han modelado 2 tipos de pines:  **Tipo** 1 y **tipo 2**
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-01.png)
 
-Los **tipo** 1 se imprimen en vertical. Tiene la base circular y son bastante delicados de imprimir. Los **Tipo 2** se imprimen en horizontal, y son más fáciles. Su base es un medio círculo
+Los **tipo** 1 se imprimen en vertical. Tiene la base circular y son bastante **delicados** de imprimir. Los **Tipo 2** se imprimen en horizontal, y son más **fáciles**. Su base es un medio círculo
 
 ## Parámetros de impresión
+
+Ambos pines se han laminado con **Cura 2.4.0**
+
+* **Tipo 1**:  Altura de capa 0.06mm
+* **Tipo 2**:  Altura de capa 0.2mm
 
 ## Probando los pines
 
