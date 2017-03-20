@@ -33,6 +33,20 @@ Para probar los pines hay que seguir los siguientes pasos:
 
 Imprimimos la **pieza de test** y **dos pines**, por ejemplo del **tipo 2** (que se imprimen más fácilmente)
 
+### Paso 2: Colocar la pieza de test sobre el servo
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-06.jpg)
+
+Colocar la pieza **sobre los taladros** de una de las orejas del servo
+
+### Paso 3: Colocar un pin
+
+TODO
+
+### Paso 4: Colocar el otro pin
+
+TODO
+
 ## Descargas
 
 | Fichero       | Descripción |
