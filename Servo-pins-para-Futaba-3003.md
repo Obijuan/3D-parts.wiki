@@ -6,7 +6,7 @@
 
 ## Introducción
 
-**Mini-clavijas** para colocar piezas en los taladros de los **Servos Futaba 3003** sin necesidad de usar tornillos y tuercas
+**Mini-clavijas** para colocar piezas en los taladros de los **Servos Futaba 3003** sin necesidad de usar tornillos ni tuercas
 
 ## Tipos de pines
 
