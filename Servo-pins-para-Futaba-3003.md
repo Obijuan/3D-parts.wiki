@@ -25,6 +25,14 @@ Ambos pines se han laminado con **Cura 2.4.0** y se han impreso en una Prusa con
 
 ## Probando los pines
 
+Para probar los pines hay que seguir los siguientes pasos:
+
+### Imprimir las piezas
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-05.jpg)
+
+Imprimimos la **pieza de test** y **dos pines**, por ejemplo del **tipo 2** (que se imprimen más fácilmente)
+
 ## Descargas
 
 | Fichero       | Descripción |
