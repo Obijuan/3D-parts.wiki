@@ -41,7 +41,13 @@ Colocar la pieza **sobre los taladros** de una de las orejas del servo
 
 ### Paso 3: Colocar un pin
 
-TODO
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-07.jpg)
+
+Colocamos uno de los pines sobre la pieza de test y **ejercemos presión** en su base
+
+![]()
+
+hasta que entre haciendo un "clac"
 
 ### Paso 4: Colocar el otro pin
 
