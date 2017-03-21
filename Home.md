@@ -1,6 +1,6 @@
 ## Mis diseños imprimibles en 3D
 
-| []()  | [Servo pins](https://github.com/Obijuan/3D-parts/wiki/Servo-pins-para-Futaba-3003)  |
+| []()  | [Servo pins para Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Servo-pins-para-Futaba-3003)  |
 |---|---|
 | [[|width=300px]]  | [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-04.png|width=300px]]  |
 
