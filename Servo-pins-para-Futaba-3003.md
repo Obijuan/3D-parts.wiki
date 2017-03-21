@@ -77,8 +77,8 @@ Así es como queda por la parte inferior
 
 | [Album de fotos en Google](https://goo.gl/photos/CUcTrBtwAyhJjxoj9)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] |
-| [[|width=300px]]     | [[|width=300px]] | 
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-11.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-12.jpg|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-02.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-03.png|width=300px]] | 
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
