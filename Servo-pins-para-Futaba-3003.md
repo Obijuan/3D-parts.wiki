@@ -63,8 +63,14 @@ Así es como queda por la parte inferior
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| [Servo-pin.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/Servo-pin.fcstd) |  | Los dos tipos de pines y la pieza de test. Fichero fuente en **FreeCAD**
-| []() |  |
+| [Servo-pin.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/Servo-pin.fcstd) | Los dos tipos de pines y la pieza de test. Fichero fuente en **FreeCAD** |
+| [Servo-pin-1.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/stl/Servo-pin-1.stl) | Pin tipo 1. Fichero **STL** |
+| [Servo-pin-2.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/stl/Servo-pin-2.stl) | Pin tipo 2. Fichero **STL** |
+| [Servo-pin-test-part.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/stl/Servo-pin-test-part.stl)  | Pieza de Prueba. Fichero **STL**
+| [Servo-pin-1.step](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/step/Servo-pin-1.step) | Pin tipo 1. Fichero **STEP**
+| [Servo-pin-2.step](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/step/Servo-pin-2.step) | Pin tipo 2. Fichero **STEP**
+| [Servo-pin-test-part.step](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/step/Servo-pin-test-part.step) | Pieza de Prueba. Fichero **STEP** |
+| [servo-pin-assembly.step](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/step/servo-pin-assembly.step) | Ensamblaje: Servo, pieza de test y pines. Fichero **STEP**
 
 
 ## Fotos
