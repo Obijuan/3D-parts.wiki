@@ -6,7 +6,7 @@
 
 ## Introducción
 
-**Mini-clavijas** para colocar piezas en los taladros de los **Servos Futaba 3003** sin necesidad de usar tornillos ni tuercas
+**Mini-clavijas** para colocar piezas en los taladros de los **Servos Futaba 3003** sin necesidad de usar tornillos ni tuercas. Diseñado en FreeCAD
 
 ## Tipos de pines
 
@@ -55,7 +55,7 @@ hasta que entre haciendo un *clac*
 
 Repetimos para el otro pin
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-10.jpg
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-10.jpg)
 
 Así es como queda por la parte inferior
 
@@ -63,7 +63,7 @@ Así es como queda por la parte inferior
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() |  |
+| [Servo-pin.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/Servo-pin.fcstd) |  | Los dos tipos de pines y la pieza de test. Fichero fuente en **FreeCAD**
 | []() |  |
 
 
