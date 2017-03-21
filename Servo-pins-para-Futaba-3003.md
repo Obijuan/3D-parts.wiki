@@ -90,10 +90,10 @@ Así es como queda por la parte inferior
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/servo-pins-for-futaba-3003)
 * [Freecad](http://www.freecadweb.org/)
 
 ## Noticias
-* **20/Marzo/2017**: Añadida la pieza a esta wiki
+* **21/Marzo/2017**: Añadida la pieza a esta wiki
 
 
