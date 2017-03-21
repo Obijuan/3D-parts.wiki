@@ -51,7 +51,13 @@ hasta que entre haciendo un *clac*
 
 ### Paso 4: Colocar el otro pin
 
-TODO
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-09.jpg)
+
+Repetimos para el otro pin
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-10.jpg
+
+Así es como queda por la parte inferior
 
 ## Descargas
 
