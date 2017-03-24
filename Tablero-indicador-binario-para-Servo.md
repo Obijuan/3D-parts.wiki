@@ -20,7 +20,7 @@
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://goo.gl/photos/N2GMH4kgggnvaQ5t6)   |           |
 |------------|----------|
 | [[|width=300px]]     | [[h|width=300px]] |
 
