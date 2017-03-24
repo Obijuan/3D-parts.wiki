@@ -2,7 +2,7 @@
 
 ## Repositorio
 
-[Github repo]()
+[Github repo](https://github.com/Obijuan/3D-parts/tree/master/2017-03-20-Servo-position-dashboard)
 
 ## Introducción
 
