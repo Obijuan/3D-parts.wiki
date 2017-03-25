@@ -28,7 +28,7 @@ Tablero indicador para **acoplar** a los **servos Futaba 3003** y visualizar las
 
 ## Vídeo
 
-[![Click to see the youtube video](http://img.youtube.com/vi/usFArnOZS_M/0.jpg)](https://www.youtube.com/watch?v=usFArnOZS_M)
+[![Click to see the youtube video](http://img.youtube.com/vi/wZMCaF08eYA/0.jpg)](https://www.youtube.com/watch?v=wZMCaF08eYA)
 
 
 ## Fotos
