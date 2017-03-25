@@ -49,7 +49,19 @@ Para el montaje del servobit completo, hay que seguir los siguientes pasos:
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-01.jpg)
 
-Será necesario un **Servo Futaba 3003** y las siguientes **piezas impresas**: [tablero](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/stl/servo-position-dashboard.stl), [soporte](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/stl/servo-support.stl), [puntero](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/stl/servo-pointer-horn1-2.stl) y [clavijas de agarre](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/stl/Servo-pin-2.stl) (servo clips)
+Será necesario un **Servo Futaba 3003** y las siguientes **piezas impresas**: [tablero](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/stl/servo-position-dashboard.stl), [soporte](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/stl/servo-support.stl), [puntero](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/stl/servo-pointer-horn1-2.stl) y [clavijas de agarre](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/stl/Servo-pin-2.stl) (servo clips). Opcionalmente dos chinchetas, bien de cabeza plana o americanas
+
+### Paso 2: Colocar el tablero indicador en el servo
+
+TODO
+
+### Paso 3: Añadir el soporte del servo
+
+TODO
+
+### Paso 4: Colocar las chinchetas indicadoras (opcional)
+
+TODO
 
 ## Descargas
 
