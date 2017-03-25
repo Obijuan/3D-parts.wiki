@@ -16,6 +16,16 @@ El tablero está diseñado en [FreeCAD](https://www.freecadweb.org/). Es una pie
 
 ![](https://github.com/Obijuan/3D-parts/raw/1aac0d9036bd18e8675b441800f78f2b857b25f2/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-03.png)
 
+Además, se pueden añadir más piezas para tener el **Servobit completo**:
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-04.png)
+
+|  Pieza  |  Descripción |
+|---------|--------------|
+|  1      |  [Puntero para servo](https://github.com/Obijuan/3D-parts/wiki/Puntero-para-Servo-Futaba-3003) |
+
+
+
 ## Probando el tablero
 
 
