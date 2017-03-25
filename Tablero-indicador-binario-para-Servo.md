@@ -43,6 +43,12 @@ En esta foto se está probando en una [Icezum Alhambra v1.1](https://github.com/
 
 ## Instrucciones de montaje
 
+Para el montaje del servobit completo, hay que seguir los siguientes pasos:
+
+### Paso 1: Componentes necesarios
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-01.jpg)
+
 
 ## Descargas
 
