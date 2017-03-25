@@ -32,6 +32,9 @@ Además, se pueden añadir más piezas para tener el **Servobit completo**:
 
 ## Probando el tablero
 
+El tablero se puede probar con [este circuito en icestudio 0.3-rc1](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/test/servobit-test1.ice)
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-test1.png)
 
 
 ## Instrucciones de montaje
