@@ -36,7 +36,10 @@ El tablero se puede probar con [este circuito en icestudio 0.3-rc1](https://gith
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-test1.png)
 
-Cada vez que se apriete el pulsador, el servo cambiará de posición, alternando entre 0 y 1
+
+En esta foto se está probando en una [Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki), a la que se le ha conectado una placa [Alhambra-button](https://github.com/PCBPrints/Alhambra-button/wiki) con un pulsador externo. Cada vez que se apriete el **pulsador**, el servo **cambiará de posición**, alternando entre 0 y 1
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-05.jpg)
 
 ## Instrucciones de montaje
 
