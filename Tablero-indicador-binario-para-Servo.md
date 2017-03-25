@@ -6,6 +6,8 @@
 
 ## Introducción
 
+Tablero indicador para **acoplar** a los **servos Futaba 3003** y visualizar las posiciones binarias, 0 y 1 del **componente ServoBit** de Icestudio, que permite "ver" los bits usando un servo
+
 
 ## Probando el tablero
 
@@ -20,6 +22,11 @@
 | ------------- |-------------|
 | []() |  Fichero fuente en **FreeCAD** |
 | []() | Pin tipo 1. Fichero **STL** |
+
+
+## Vídeo
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
 ## Fotos
