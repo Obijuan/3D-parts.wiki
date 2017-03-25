@@ -25,8 +25,10 @@ Además, se pueden añadir más piezas para tener el **Servobit completo**:
 |  1      |  [Puntero para servo](https://github.com/Obijuan/3D-parts/wiki/Puntero-para-Servo-Futaba-3003) |
 |  2      | Chincheta americana (opcional) |
 |  3      | [Servo pins](https://github.com/Obijuan/3D-parts/wiki/Servo-pins-para-Futaba-3003)
-
-
+|  4      | Chincheta de cabeza plana (opcional) |
+|  5      | Tablero indicador impreso |
+|  6      | Servo Futaba 3003 |
+|  7      | [Soporte para Servo](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003) |
 
 ## Probando el tablero
 
