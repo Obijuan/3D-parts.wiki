@@ -12,6 +12,8 @@ Tablero indicador para **acoplar** a los **servos Futaba 3003** y visualizar las
 
 ## Características
 
+El tablero está diseñado en [FreeCAD](https://www.freecadweb.org/). Es una pieza que tiene dos taladros para acoplar al Servo Futaba 3003 y unos agujeros pequeños para colocar **chinchetas** opcionales, en las posiciones correspondientes al 0 y al 1
+
 ![](https://github.com/Obijuan/3D-parts/raw/1aac0d9036bd18e8675b441800f78f2b857b25f2/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-03.png)
 
 ## Probando el tablero
@@ -51,7 +53,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 
 ## Enlaces
 * [Pieza en Youmagine]()
-* [Freecad]()
+* [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
 * **24/Marzo/2017**: Añadida la pieza a esta wiki
