@@ -9,6 +9,8 @@
 Tablero indicador para **acoplar** a los **servos Futaba 3003** y visualizar las posiciones binarias, 0 y 1 del **componente ServoBit** de Icestudio, que permite **"ver" los bits** usando un servo
 
 
+## Características
+
 ## Probando el tablero
 
 
