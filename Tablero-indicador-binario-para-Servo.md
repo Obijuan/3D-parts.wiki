@@ -61,7 +61,7 @@ Colocar el panel sobre el servo, como se indica en la imagen
 
 Colocar las **clavijas impresas** ([Servo pins](https://github.com/Obijuan/3D-parts/wiki/Servo-pins-para-Futaba-3003)) para amarrar el tablero al servo. 
 
-TODO
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-04.jpg)
 
 Simplemente hay que ejercer presión sobre su base hasta que sobresalgan por la parte inferior. Se deberá oir un *clac* cuando entren
 
