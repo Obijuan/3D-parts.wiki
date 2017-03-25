@@ -7,6 +7,10 @@
 ## Introducción
 
 
+## Probando el tablero
+
+
+
 ## Instrucciones de montaje
 
 
