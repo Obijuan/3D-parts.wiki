@@ -43,7 +43,7 @@ En esta foto se está probando en una [Icezum Alhambra v1.1](https://github.com/
 
 ## Instrucciones de montaje
 
-Para el montaje del servobit completo, hay que seguir los siguientes pasos:
+Para el montaje del servobit completo, hay que seguir **los siguientes pasos**:
 
 ### Paso 1: Componentes necesarios
 
