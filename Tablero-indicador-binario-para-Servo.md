@@ -73,6 +73,10 @@ TODO
 
 TODO
 
+### Paso 5: Colocar el puntero
+
+TODO
+
 ## Descargas
 
 | Fichero       | Descripción |
