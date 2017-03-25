@@ -57,7 +57,13 @@ Será necesario un **Servo Futaba 3003** y las siguientes **piezas impresas**: [
 
 Colocar el panel sobre el servo, como se indica en la imagen
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-03.jpg)
+
+Colocar las **clavijas impresas** ([Servo pins](https://github.com/Obijuan/3D-parts/wiki/Servo-pins-para-Futaba-3003)) para amarrar el tablero al servo. 
+
 TODO
+
+Simplemente hay que ejercer presión sobre su base hasta que sobresalgan por la parte inferior. Se deberá oir un *clac* cuando entren
 
 ### Paso 3: Añadir el soporte del servo
 
