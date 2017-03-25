@@ -67,6 +67,8 @@ Simplemente hay que ejercer presión sobre su base hasta que sobresalgan por la 
 
 ### Paso 3: Añadir el soporte del servo
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-05.jpg)
+
 TODO
 
 ### Paso 4: Colocar las chinchetas indicadoras (opcional)
