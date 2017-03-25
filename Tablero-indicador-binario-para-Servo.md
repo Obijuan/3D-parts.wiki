@@ -55,7 +55,7 @@ Será necesario un **Servo Futaba 3003** y las siguientes **piezas impresas**: [
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-02.jpg)
 
-Colocar el panel como se indica en la imagen
+Colocar el panel sobre el servo, como se indica en la imagen
 
 TODO
 
