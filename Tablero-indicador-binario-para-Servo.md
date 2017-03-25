@@ -12,7 +12,7 @@ Tablero indicador para **acoplar** a los **servos Futaba 3003** y visualizar las
 
 ## Características
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-03.png)
+![](https://github.com/Obijuan/3D-parts/raw/1aac0d9036bd18e8675b441800f78f2b857b25f2/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-03.png)
 
 ## Probando el tablero
 
