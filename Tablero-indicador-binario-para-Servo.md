@@ -81,7 +81,9 @@ Opcionalmente se pueden colocar **chinchetas** para marchas las posiciones 0 y 1
 
 ### Paso 5: Colocar el puntero
 
-TODO
+Finalmente **colocamos el punter**o que indica la posición actual del servo. Es necesario que el eje del servo se mueva **en sentido horario hasta el tope**, y en esa posición se coloque el puntero apuntando hacia la derecha, marcando la posición 0
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-08.jpg)
 
 ## Descargas
 
