@@ -89,8 +89,10 @@ Finalmente **colocamos el punter**o que indica la posición actual del servo. Es
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() |  Fichero fuente en **FreeCAD** |
-| []() | Pin tipo 1. Fichero **STL** |
+| [Servo-position-dashboard.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/Servo-position-dashboard.fcstd) |  Pieza, ensamblaje y despiece. Fichero fuente en **FreeCAD** |
+| [servo-position-dashboard.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/stl/servo-position-dashboard.stl) | Pieza para imprimir. Fichero **STL** |
+| [servo-position-dashboard.step](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/step/servo-position-dashboard.step) | Pieza. Formato **STEP** |
+| [servo-position-dashboard-assembly.step](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/step/servo-position-dashboard-assembly.step) | Ensamblaje. Formato **STEP** |
 
 
 ## Vídeo
