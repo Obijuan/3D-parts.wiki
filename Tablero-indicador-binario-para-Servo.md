@@ -104,7 +104,8 @@ Finalmente **colocamos el punter**o que indica la posición actual del servo. Es
 
 | [Album de fotos en Google](https://goo.gl/photos/N2GMH4kgggnvaQ5t6)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[h|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/Servo-position-dasboard-01.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/Servo-position-dasboard-04.png|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/Servo-position-dasboard-09.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/Servo-position-dasboard-10.png|width=300px]] |
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
