@@ -75,7 +75,9 @@ Colocamos el servo encima del soporte y presionamos ligeramente
 
 ### Paso 4: Colocar las chinchetas indicadoras (opcional)
 
-TODO
+Opcionalmente se pueden colocar **chinchetas** para marchas las posiciones 0 y 1. Las chinchetas de **cabeza** plana se colocan en los **agujeros centrales**, pero si son **americanas** (con la cabeza saliente) se colocan en los **agujeros de los extremos** (para que no choquen con el puntero)
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-07.jpg)
 
 ### Paso 5: Colocar el puntero
 
