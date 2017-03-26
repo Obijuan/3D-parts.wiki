@@ -117,7 +117,7 @@ Finalmente **colocamos el punter**o que indica la posición actual del servo. Es
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/servo-binary-position-dashboard)
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
