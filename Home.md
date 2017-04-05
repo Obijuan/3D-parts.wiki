@@ -1,6 +1,6 @@
 ## Mis diseños imprimibles en 3D
 
-|     | Fijador de cables  |
+|     | [Fijador de cables](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-cables-con-chinchetas)  |
 |-----|------|
 |     |      |
 
