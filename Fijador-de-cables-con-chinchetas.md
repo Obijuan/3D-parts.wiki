@@ -22,9 +22,16 @@ Los cables se situan en el **alojamiento** y al colocar la(s) chincheta(s) queda
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-06.png)
 
-## Instrucciones de montaje
+Los **diferentes elementos** se muestran en este diagrama explosionado:
 
-### Paso 1: Componentes necesarios
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-07.png)
+
+| Pieza   | Descripción     |
+|---------|-----------------|
+|   1     |  Chinchetas     |
+|   2     | Pieza fijadora  |
+|   3     | Cables          |
+|   4     | Tablero         |
 
 ## Descargas
 
