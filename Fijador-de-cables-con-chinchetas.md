@@ -42,7 +42,7 @@ Los **diferentes elementos** se muestran en este diagrama explosionado:
 | [wire-holder-double.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/stl/wire-holder-double.stl) | Pieza fija-cables doble. Fichero **STL** |
 | [wire-holder-single.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/step/wire-holder-single.step) | Pieza fija-cables simple. Fichero **Step** |
 | [wire-holder-double.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/step/wire-holder-double.step) | Pieza fija-cables doble. Fichero **Step** |
-| []() | Ensamblaje. Fichero **Step** |
+| [wire-holder-assembly.stp](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/step/wire-holder-assembly.stp) | Ensamblaje. Fichero **Step** |
 
 ## Fotos
 
