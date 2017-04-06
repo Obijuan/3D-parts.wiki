@@ -16,7 +16,7 @@ Yo las uso para **ordenar los cables de los periféricos** que conecto a la tarj
 
 Hay **dos tipos de piezas**, las **simples**, con hueco para una única chincheta, y las **dobles**, que tienen para dos
 
-
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-05.png)
 
 ## Instrucciones de montaje
 
