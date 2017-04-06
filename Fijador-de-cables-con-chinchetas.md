@@ -6,6 +6,8 @@
 
 ## Introducción
 
+Pieza para **fijar los cables a un tablero** de corcho, cartón o foam, y así poder organizarlos mejor. Yo lo uso para ordenar los cables de los periféricos que conecto a la tarjeta con FPGA [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+
 ## Características
 
 ## Probando el tablero
