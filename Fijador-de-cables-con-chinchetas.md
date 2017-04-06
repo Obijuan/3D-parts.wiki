@@ -18,6 +18,10 @@ Hay **dos tipos de piezas**, las **simples**, con hueco para una única chinchet
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-05.png)
 
+Los cables se situan en el **alojamiento** y al colocar la(s) chincheta(s) quedan **aprisionados** contra el tablero
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-06.png)
+
 ## Instrucciones de montaje
 
 ### Paso 1: Componentes necesarios
