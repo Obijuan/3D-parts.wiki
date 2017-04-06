@@ -46,8 +46,11 @@ Los **diferentes elementos** se muestran en este diagrama explosionado:
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://goo.gl/photos/rjYR2jsP5b5w2Me89)   |           |
 |------------|----------|
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
 
 ## Autor
