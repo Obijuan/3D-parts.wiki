@@ -37,8 +37,12 @@ Los **diferentes elementos** se muestran en este diagrama explosionado:
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() |   Fichero fuente en **FreeCAD** |
-| []() |  Fichero **STL** |
+| [wire-holder.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/wire-holder.fcstd) | Piezas fija-cables. Ensamblaje. Explosionado. Fichero fuente en **FreeCAD** |
+| [wire-holder-single.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/stl/wire-holder-single.stl) |  Pieza fija-cables simple. Fichero **STL** |
+| [wire-holder-double.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/stl/wire-holder-double.stl) | Pieza fija-cables doble. Fichero **STL** |
+| [wire-holder-single.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/step/wire-holder-single.step) | Pieza fija-cables simple. Fichero **Step** |
+| [wire-holder-double.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/step/wire-holder-double.step) | Pieza fija-cables doble. Fichero **Step** |
+| []() | Ensamblaje. Fichero **Step** |
 
 ## Fotos
 
