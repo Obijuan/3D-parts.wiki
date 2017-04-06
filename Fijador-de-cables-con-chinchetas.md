@@ -14,7 +14,9 @@ Yo las uso para **ordenar los cables de los periféricos** que conecto a la tarj
 
 ## Características
 
-## Probando el tablero
+Hay **dos tipos de piezas**, las **simples**, con hueco para una única chincheta, y las **dobles**, que tienen para dos
+
+
 
 ## Instrucciones de montaje
 
