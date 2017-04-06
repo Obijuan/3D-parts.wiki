@@ -48,10 +48,10 @@ Los **diferentes elementos** se muestran en este diagrama explosionado:
 
 | [Album de fotos en Google](https://goo.gl/photos/rjYR2jsP5b5w2Me89)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] |
-| [[|width=300px]]     | [[|width=300px]] |
-| [[|width=300px]]     | [[|width=300px]] |
-| [[|width=300px]]     | [[|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-08.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-09.jpg|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-10.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-11.jpg|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-12.jpg|width=300px]]     |  |
+
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
