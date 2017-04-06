@@ -63,11 +63,11 @@ Los **diferentes elementos** se muestran en este diagrama explosionado:
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/wire-holder-40-58)
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
-* **xx/Abril/2017**: Añadida la pieza a esta wiki
+* **06/Abril/2017**: Añadida la pieza a esta wiki
 
 
 
