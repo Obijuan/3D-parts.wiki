@@ -14,7 +14,7 @@ Yo las uso para **ordenar los cables de los periféricos** que conecto a la tarj
 
 ## Características
 
-Hay **dos tipos de piezas**, las **simples**, con hueco para una única chincheta, y las **dobles**, que tienen para dos
+Hay **dos tipos de piezas**, las **simples**, con hueco para una única chincheta, y las **dobles**, que tienen para dos. Las **simples**, al llevar sólo una chincheta, ocupan menos espacio pero tienen el inconveniente de que **pueden rotar**. Las **dobles** ocupan más, pero quedan **perfectamente ancladas** y no rotan
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-05.png)
 
@@ -32,6 +32,8 @@ Los **diferentes elementos** se muestran en este diagrama explosionado:
 |   2     | Pieza fijadora  |
 |   3     | Cables          |
 |   4     | Tablero         |
+
+El tablero puede ser de cartón, corcho o foam
 
 ## Descargas
 
