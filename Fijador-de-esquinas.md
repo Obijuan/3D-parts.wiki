@@ -29,7 +29,7 @@ y así es como quedaría en la parte inferior
 
 Los **diferentes elementos** se muestran en este diagrama explosionado:
 
-![](![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-07.png))
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-07.png)
 
 | Pieza   | Descripción     |
 |---------|-----------------|
