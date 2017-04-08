@@ -11,7 +11,7 @@
 
 Los **diferentes elementos** se muestran en este diagrama explosionado:
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-07.png)
+![]()
 
 | Pieza   | Descripción     |
 |---------|-----------------|
