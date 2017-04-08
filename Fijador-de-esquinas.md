@@ -19,16 +19,24 @@ Las esquinas de la pieza a fijar se situan en el **alojamiento** y al colocar la
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-04.png)
 
+En esta imagen se está fijando el [Soporte de servos](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003) mediante **dos piezas dobles**, con dos chinchetas cada una
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-05.png)
+
+y así es como quedaría en la parte inferior
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-06.png)
+
 Los **diferentes elementos** se muestran en este diagrama explosionado:
 
-![]()
+![](![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-07.png))
 
 | Pieza   | Descripción     |
 |---------|-----------------|
-|   1     |      |
-|   2     |   |
-|   3     |           |
-|   4     |          |
+|   1     |  Chinchetas    |
+|   2     |  Fijador de esquina |
+|   3     |  Pieza a fijar         |
+|   4     |  Tablero        |
 
 El tablero puede ser de cartón, corcho o foam
 
