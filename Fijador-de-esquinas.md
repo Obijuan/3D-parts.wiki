@@ -58,7 +58,7 @@ El tablero puede ser de cartón, corcho o foam
 | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-08.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-09.jpg|width=300px]] |
 | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-10.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-11.jpg|width=300px]] |
 | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-12.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-13.jpg|width=300px]] |
-
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-14.jpg|width=300px]]     |
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
