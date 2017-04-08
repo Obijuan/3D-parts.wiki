@@ -11,6 +11,9 @@ Piezas para **fijar elementos**, como el soporte de servos o la [Icezum Alhambra
 
 ## Características
 
+Hay **dos tipos de piezas**, las **simples**, con hueco para una única chincheta, y las **dobles**, que tienen para dos. Las **simples**, al llevar sólo una chincheta, ocupan menos espacio pero tienen el inconveniente de que **pueden rotar**. Las **dobles** ocupan más, pero quedan **perfectamente ancladas** y no rotan
+
+
 Los **diferentes elementos** se muestran en este diagrama explosionado:
 
 ![]()
