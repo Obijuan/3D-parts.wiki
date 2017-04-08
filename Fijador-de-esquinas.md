@@ -47,14 +47,21 @@ El tablero puede ser de cartón, corcho o foam
 | [corner-holder.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/corner-holder.fcstd) | Piezas fija-esquinas. Ensamblaje. Explosionado. Fichero fuente en **FreeCAD** |
 | [corner-holder-single.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/stl/corner-holder-single.stl) |  Pieza fija-esquinas simple. Fichero **STL** |
 | [corner-holder-double.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/stl/corner-holder-double.stl) | Pieza fija-esquinas doble. Fichero **STL** |
-| []() | Pieza fija-esquinas. Fichero **Step** |
-| []() | Pieza fija-esquinas doble. Fichero **Step** |
-| []() | Ensamblaje. Fichero **Step** |
+| [corner-holder-single.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/step/corner-holder-single.step) | Pieza fija-esquinas. Fichero **Step** |
+| [corner-holder-double.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/step/corner-holder-double.step) | Pieza fija-esquinas doble. Fichero **Step** |
+| [corner-holder-assembly.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/step/corner-holder-assembly.step) | Ensamblaje. Fichero **Step** |
 
 ## Fotos
 
 | [Album de fotos en Google]()   |           |
 |------------|----------|
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
 
 
