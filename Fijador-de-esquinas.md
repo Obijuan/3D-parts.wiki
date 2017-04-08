@@ -70,7 +70,7 @@ El tablero puede ser de cartón, corcho o foam
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/corner-holder)
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
