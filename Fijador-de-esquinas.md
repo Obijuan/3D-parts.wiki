@@ -53,7 +53,7 @@ El tablero puede ser de cartón, corcho o foam
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://goo.gl/photos/bJXsmrqPbpZycmuJA)   |           |
 |------------|----------|
 | [[|width=300px]]     | [[|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
