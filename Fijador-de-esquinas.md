@@ -13,6 +13,11 @@ Piezas para **fijar elementos**, como el soporte de servos o la [Icezum Alhambra
 
 Hay **dos tipos de piezas**, las **simples**, con hueco para una única chincheta, y las **dobles**, que tienen para dos. Las **simples**, al llevar sólo una chincheta, ocupan menos espacio pero tienen el inconveniente de que **pueden rotar**. Las **dobles** ocupan más, pero quedan **perfectamente ancladas** y no rotan
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-03.png)
+
+Las esquinas de la pieza a fijar se situan en el **alojamiento** y al colocar la(s) chincheta(s) quedan **aprisionados** contra el tablero
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-04.png)
 
 Los **diferentes elementos** se muestran en este diagrama explosionado:
 
