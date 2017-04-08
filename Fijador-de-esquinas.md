@@ -1,2 +1,61 @@
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-01.jpg)
 
+## Repositorio
+
+[Github repo](https://github.com/Obijuan/3D-parts/tree/master/2017-04-07-corner-holder)
+
+## Introducción
+
+
+## Características
+
+Los **diferentes elementos** se muestran en este diagrama explosionado:
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-07.png)
+
+| Pieza   | Descripción     |
+|---------|-----------------|
+|   1     |      |
+|   2     |   |
+|   3     |           |
+|   4     |          |
+
+El tablero puede ser de cartón, corcho o foam
+
+## Descargas
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| []() | Piezas fija-esquinas. Ensamblaje. Explosionado. Fichero fuente en **FreeCAD** |
+| []() |  Pieza fija-esquinas simple. Fichero **STL** |
+| []() | Pieza fija-esquinas doble. Fichero **STL** |
+| []() | Pieza fija-esquinas. Fichero **Step** |
+| []() | Pieza fija-esquinas doble. Fichero **Step** |
+| []() | Ensamblaje. Fichero **Step** |
+
+## Fotos
+
+| [Album de fotos en Google]()   |           |
+|------------|----------|
+| [[|width=300px]]     | [[|width=300px]] |
+
+
+
+## Autor
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+
+## Licencia
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/attribution-share-alike-creative-commons-license.png)
+
+Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Enlaces
+* [Pieza en Youmagine]()
+* [Freecad](https://www.freecadweb.org/)
+
+## Noticias
+* **08/Abril/2017**: Añadida la pieza a esta wiki
+
+
+
