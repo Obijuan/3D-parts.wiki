@@ -5,7 +5,7 @@
 [Github repo](https://github.com/Obijuan/3D-parts/tree/master/2017-04-07-corner-holder)
 
 ## Introducción
-Piezas para **fijar elementos**, como el soporte de servos o la [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), a un **tablero de corcho, cartón o foam++, y así poder trabajar mejor. Diseñadas en [FreeCAD](https://www.freecadweb.org/)
+Piezas para **fijar elementos**, como el soporte de servos o la [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), a un **tablero de corcho, cartón o foam**, y así poder trabajar mejor. Diseñadas en [FreeCAD](https://www.freecadweb.org/)
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-02.jpg)
 
