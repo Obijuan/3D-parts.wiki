@@ -44,9 +44,9 @@ El tablero puede ser de cartón, corcho o foam
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | Piezas fija-esquinas. Ensamblaje. Explosionado. Fichero fuente en **FreeCAD** |
-| []() |  Pieza fija-esquinas simple. Fichero **STL** |
-| []() | Pieza fija-esquinas doble. Fichero **STL** |
+| [corner-holder.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/corner-holder.fcstd) | Piezas fija-esquinas. Ensamblaje. Explosionado. Fichero fuente en **FreeCAD** |
+| [corner-holder-single.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/stl/corner-holder-single.stl) |  Pieza fija-esquinas simple. Fichero **STL** |
+| [corner-holder-double.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/stl/corner-holder-double.stl) | Pieza fija-esquinas doble. Fichero **STL** |
 | []() | Pieza fija-esquinas. Fichero **Step** |
 | []() | Pieza fija-esquinas doble. Fichero **Step** |
 | []() | Ensamblaje. Fichero **Step** |
