@@ -1,6 +1,6 @@
 ## Mis diseños imprimibles en 3D
 
-|     | [Fijador de cables](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-cables-con-chinchetas)  |
+| Fijador de esquinas    | [Fijador de cables](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-cables-con-chinchetas)  |
 |-----|------|
 |     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-01.jpg|width=300px]]   |
 
