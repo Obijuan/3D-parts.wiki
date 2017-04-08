@@ -55,8 +55,8 @@ El tablero puede ser de cartón, corcho o foam
 
 | [Album de fotos en Google](https://goo.gl/photos/bJXsmrqPbpZycmuJA)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] |
-| [[|width=300px]]     | [[|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-08.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-09.jpg|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-10.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-11.jpg|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
