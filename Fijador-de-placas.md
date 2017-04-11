@@ -35,6 +35,47 @@ Los diferentes elementos se muestran en este **diagrama explosionado**
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-10.png)
 
+| Pieza   | Descripción     |
+|---------|-----------------|
+|   1     |  Chinchetas    |
+|   2     |  Pieza fijadora |
+|   3     |  Conector hembra abrochado de 3 posiciones         |
+|   4     |  Placa periférica        |
+|   5     |  Tablero  |
+
+## Descargas
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| []() | Piezas fija-esquinas. Ensamblaje. Explosionado. Fichero fuente en **FreeCAD** |
+| []() |  Pieza fija-esquinas simple. Fichero **STL** |
+| []() | Pieza fija-esquinas doble. Fichero **STL** |
+| []() | Pieza fija-esquinas. Fichero **Step** |
+| [) | Pieza fija-esquinas doble. Fichero **Step** |
+| []() | Ensamblaje. Fichero **Step** |
+
+## Fotos
+
+| [Album de fotos en Google]()   |           |
+|------------|----------|
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
 
 
-TODO
+## Autor
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+
+## Licencia
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/attribution-share-alike-creative-commons-license.png)
+
+Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Enlaces
+* [Pieza en Youmagine]()
+* [Freecad](https://www.freecadweb.org/)
+
+## Noticias
+* **11/Abril/2017**: Añadida la pieza a esta wiki
