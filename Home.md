@@ -2,7 +2,7 @@
 
 |    | [Fijador de placas](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-placas) |
 |----|-----------------------|
-|    |                       |
+|    |   [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-01.jpg|width=300px]]                    |
 
 | [Fijador de esquinas](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-esquinas)    | [Fijador de cables](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-cables-con-chinchetas)  |
 |-----|------|
