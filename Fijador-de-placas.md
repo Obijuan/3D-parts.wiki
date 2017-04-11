@@ -60,7 +60,7 @@ Los diferentes elementos se muestran en este **diagrama explosionado**
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://goo.gl/photos/qNpB3kGczGFRE8AD6)   |           |
 |------------|----------|
 | [[|width=300px]]     | [[|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
