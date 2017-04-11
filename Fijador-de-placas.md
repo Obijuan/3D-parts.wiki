@@ -43,6 +43,15 @@ Los diferentes elementos se muestran en este **diagrama explosionado**
 |   4     |  Placa periférica        |
 |   5     |  Tablero  |
 
+## Pieza Paramétrica
+
+TODO
+
+
+### Instrucciones
+
+TODO
+
 ## Descargas
 
 | Fichero       | Descripción |
