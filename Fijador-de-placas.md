@@ -52,11 +52,11 @@ Los diferentes elementos se muestran en este **diagrama explosionado**
 | [board-clampx2.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/stl/board-clampx2.stl) | Pieza fija-placas doble. Fichero **STL** |
 | [board-clampx3.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/stl/board-clampx3.stl) | Pieza fija-placas. Triple. Fichero **STL** |
 | [board-clampx4.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/stl/board-clampx4.stl) | Pieza fija-placas. Cuadruple. Fichero **STL** |
-| []() | Pieza fija-placas simple. Fichero **Step** |
-| []() | Pieza fija-placas doble. Fichero **Step** |
-| []() | Pieza fija-placas triple. Fichero **Step** |
-| []() | Pieza fija-placas cuadruple. Fichero **Step** |
-| []() | Ensamblaje. Fichero **Step** |
+| [board-clampx1.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/step/board-clampx1.step) | Pieza fija-placas simple. Fichero **Step** |
+| [board-clampx2.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/step/board-clampx1.step) | Pieza fija-placas doble. Fichero **Step** |
+| [board-clampx3.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/step/board-clampx1.step) | Pieza fija-placas triple. Fichero **Step** |
+| [board-clampx4.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/step/board-clampx1.step) | Pieza fija-placas cuadruple. Fichero **Step** |
+| [board-clampx5.step](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/step/board-clamp-assembly.step) | Ensamblaje. Fichero **Step** |
 
 ## Fotos
 
