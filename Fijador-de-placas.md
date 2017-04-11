@@ -31,4 +31,6 @@ La pieza es **paramétrica**, de forma que se puede indicar **el número de carr
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-06.png)
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-07.png)
 
+Los diferentes elementos se muestran en este **diagrama explosionado**
+
 TODO
