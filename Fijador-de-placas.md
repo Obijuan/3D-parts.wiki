@@ -13,4 +13,10 @@ Las he diseñado para usarlas con los **periféricos** de la placa con FPGA [Ice
 
 ## Características
 
+La **pieza básica** tiene un carril central por el que se encaja el **conector hembra abrochado de tres posiciones**
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-03.png)
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-04.png)
+
 TODO
