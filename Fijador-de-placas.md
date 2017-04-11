@@ -62,7 +62,7 @@ Los diferentes elementos se muestran en este **diagrama explosionado**
 
 | [Album de fotos en Google](https://goo.gl/photos/qNpB3kGczGFRE8AD6)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-11.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-09.png|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
