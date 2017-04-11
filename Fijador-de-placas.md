@@ -47,11 +47,15 @@ Los diferentes elementos se muestran en este **diagrama explosionado**
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | Piezas fija-esquinas. Ensamblaje. Explosionado. Fichero fuente en **FreeCAD** |
-| []() |  Pieza fija-esquinas simple. Fichero **STL** |
-| []() | Pieza fija-esquinas doble. Fichero **STL** |
-| []() | Pieza fija-esquinas. Fichero **Step** |
-| [) | Pieza fija-esquinas doble. Fichero **Step** |
+| [board-clamp.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/board-clamp.fcstd) | Piezas fija-placas. Ensamblaje. Explosionado. Fichero fuente en **FreeCAD** |
+| []() |  Pieza fija-placas simple. Fichero **STL** |
+| []() | Pieza fija-placas doble. Fichero **STL** |
+| []() | Pieza fija-placas. Triple. Fichero **STL** |
+| []() | Pieza fija-placas. Cuadruple. Fichero **STL** |
+| []() | Pieza fija-placas simple. Fichero **Step** |
+| []() | Pieza fija-placas doble. Fichero **Step** |
+| []() | Pieza fija-placas triple. Fichero **Step** |
+| []() | Pieza fija-placas cuadruple. Fichero **Step** |
 | []() | Ensamblaje. Fichero **Step** |
 
 ## Fotos
