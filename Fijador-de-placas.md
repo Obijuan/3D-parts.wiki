@@ -48,10 +48,10 @@ Los diferentes elementos se muestran en este **diagrama explosionado**
 | Fichero       | Descripción |
 | ------------- |-------------|
 | [board-clamp.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/board-clamp.fcstd) | Piezas fija-placas. Ensamblaje. Explosionado. Fichero fuente en **FreeCAD** |
-| []() |  Pieza fija-placas simple. Fichero **STL** |
-| []() | Pieza fija-placas doble. Fichero **STL** |
-| []() | Pieza fija-placas. Triple. Fichero **STL** |
-| []() | Pieza fija-placas. Cuadruple. Fichero **STL** |
+| [board-clampx1.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/stl/board-clampx1.stl) |  Pieza fija-placas simple. Fichero **STL** |
+| [board-clampx2.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/stl/board-clampx2.stl) | Pieza fija-placas doble. Fichero **STL** |
+| [board-clampx3.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/stl/board-clampx3.stl) | Pieza fija-placas. Triple. Fichero **STL** |
+| [board-clampx3.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/stl/board-clampx4.stl) | Pieza fija-placas. Cuadruple. Fichero **STL** |
 | []() | Pieza fija-placas simple. Fichero **Step** |
 | []() | Pieza fija-placas doble. Fichero **Step** |
 | []() | Pieza fija-placas triple. Fichero **Step** |
