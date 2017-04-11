@@ -4,4 +4,10 @@
 
 [Github repo](https://github.com/Obijuan/3D-parts/tree/master/2017-04-04-Board-clamp)
 
+## Introducción
+Piezas para **fijar placas** con conector hembra abrochado a un **tablero de corcho, cartón o foam**, y así poder trabajar mejor. Diseñadas en [FreeCAD](https://www.freecadweb.org/)
+
+![]()
+
+
 TODO
