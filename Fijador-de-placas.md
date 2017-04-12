@@ -50,7 +50,15 @@ TODO
 
 ## Instrucciones
 
-TODO
+Para usar el fijador de placas seguir las siguientes instrucciones:
+
+### Paso 1: Imprimir la pieza
+
+El primer paso es **seleccionar la pieza** que se quiere: simple, doble, triple... o con N abrazaderas, e imprimirla. En este ejemplo utilizaremos una **pieza simple**, con hueco para una placa
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/boad-clamp-inst-01.png)
+
+Es importante fijarse en la **muesca** indicada. Hay que colocar la pieza de forma que quede a la izquierda. **Esto es muy importante**
 
 ## Descargas
 
