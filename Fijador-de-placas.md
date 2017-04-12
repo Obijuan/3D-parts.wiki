@@ -63,9 +63,9 @@ Es importante fijarse en la **muesca** indicada. Hay que colocar la pieza de for
 
 ### Paso 2: Preparar el conector
 
-Colocar el conector como se indica en la figura, de forma que su parte trasera se apoye sobre la parte frontal de la pieza. ¡Muy importante! La muesca tiene que quedar a la izquierda
+Colocar el **conector** como se indica en la figura, de forma que su **parte trasera** se apoye sobre la parte frontal de la pieza. **¡Muy importante!** La **muesca** tiene que quedar a la izquierda
 
-![]()
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/boad-clamp-inst-02.png)
 
 ### Paso 3: Insertar el conector
 
