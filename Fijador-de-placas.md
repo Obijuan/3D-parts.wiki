@@ -154,4 +154,4 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
-* **11/Abril/2017**: Añadida la pieza a esta wiki
+* **12/Abril/2017**: Añadida la pieza a esta wiki
