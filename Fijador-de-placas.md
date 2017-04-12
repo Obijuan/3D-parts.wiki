@@ -60,6 +60,28 @@ El primer paso es **seleccionar la pieza** que se quiere: simple, doble, triple.
 
 Es importante fijarse en la **muesca** indicada. Hay que colocar la pieza de forma que quede a la izquierda. **Esto es muy importante**
 
+
+### Paso 2: Preparar el conector
+
+Colocar el conector como se indica en la figura, de forma que su parte trasera se apoye sobre la parte frontal de la pieza. ¡Muy importante! La muesca tiene que quedar a la izquierda
+
+![]()
+
+### Paso 3: Insertar el conector
+
+Haremos fuerza para que el conector entre en la abrazadera y se deslice. Es necesario ejercer presión, ya que los laterales de la abrazadera tiene que doblarse ligeramente para aprisionar el conector
+
+![]()
+
+### Paso 4: Colocar la placa
+
+![]()
+
+### Paso 5: Fijar la pieza al tablero con chinchetas
+
+![]()
+
+
 ## Descargas
 
 | Fichero       | Descripción |
