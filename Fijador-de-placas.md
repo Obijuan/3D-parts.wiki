@@ -48,7 +48,7 @@ Los diferentes elementos se muestran en este **diagrama explosionado**
 TODO
 
 
-### Instrucciones
+## Instrucciones
 
 TODO
 
