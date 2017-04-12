@@ -65,13 +65,13 @@ Es importante fijarse en la **muesca** indicada. Hay que colocar la pieza de for
 
 Colocar el **conector** como se indica en la figura, de forma que su **parte trasera** se apoye sobre la parte frontal de la pieza. **¡Muy importante!** La **muesca** tiene que quedar a la izquierda
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/boad-clamp-inst-02.png)
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/boad-clamp-inst-02.jpg)
 
 ### Paso 3: Insertar el conector
 
-Haremos fuerza para que el conector entre en la abrazadera y se deslice. Es necesario ejercer presión, ya que los laterales de la abrazadera tiene que doblarse ligeramente para aprisionar el conector
+Haremos fuerza para que el conector entre en la abrazadera y se deslice. **Es necesario ejercer presión**, ya que los laterales de la abrazadera tiene que doblarse ligeramente para aprisionar el conector
 
-![]()
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/boad-clamp-inst-03.jpg)
 
 ### Paso 4: Colocar la placa
 
