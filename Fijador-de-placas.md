@@ -73,13 +73,17 @@ Haremos fuerza para que el conector entre en la abrazadera y se deslice. **Es ne
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/boad-clamp-inst-03.jpg)
 
-### Paso 4: Colocar la placa
+### Paso 4: Conectar la placa
 
-![]()
+Ahora ya se puede **conectar** la placa al conector
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/boad-clamp-inst-04.jpg)
 
 ### Paso 5: Fijar la pieza al tablero con chinchetas
 
-![]()
+Y por último se usan **dos chinchetas para fijar** la placa al panel de corcho, cartón o foam
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/boad-clamp-inst-04.jpg)
 
 
 ## Descargas
