@@ -81,9 +81,9 @@ Ahora ya se puede **conectar** la placa al conector
 
 ### Paso 5: Fijar la pieza al tablero con chinchetas
 
-Y por último se usan **dos chinchetas para fijar** la placa al panel de corcho, cartón o foam
+Y por último se usan **dos chinchetas para fijar** la placa al panel de corcho, cartón o foam. Según la placa conectada, el conector se puede deslizar para estar más o menos saliente
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/boad-clamp-inst-04.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/boad-clamp-inst-05.jpg)
 
 
 ## Descargas
