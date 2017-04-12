@@ -150,7 +150,7 @@ Y por último se usan **dos chinchetas para fijar** la placa al panel de corcho,
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/board-clamp)
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
