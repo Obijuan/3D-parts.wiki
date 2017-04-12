@@ -45,8 +45,37 @@ Los diferentes elementos se muestran en este **diagrama explosionado**
 
 ## Pieza Paramétrica
 
-TODO
+La pieza es paramétrica. Se puede especificar el número de abrazaderas que se quieren tener, para fijar múltiples placas al panel. Por defecto, están generadas las piezas con 1, 2, 3 y 4 abrazaderas. Para generar una pieza con un número mayor, hay que seguir los siguientes pasos:
 
+### Paso 1: Abrir el fichero con las fuentes de la pieza en FreeCAD
+
+Por defecto, aparecerá una pieza con sólo 1 abrazadera
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/Board-clamp-parametric-01.png)
+
+### Paso 2: Abrir la hoja de cálculo
+
+Pinchar en el **objeto param** situado en la izquierda, para abrir la hoja de datos con el parámetro que permite cambiar el **número de abrazadoras** (number of clamps)
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/Board-clamp-parametric-02.png)
+
+### Paso 3: Establecer el nuevo número de abrazaderas
+
+Cambiar el parámetro al número que se quiera. Por ejemplo 10
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/Board-clamp-parametric-03.png)
+
+Si ahora cambiamos la pestaña para ver la pieza, observamos cómo ha cambiado y tiene 10 abrazaderas
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/Board-clamp-parametric-04.png)
+
+### Paso 4: Exportar a STL la nueva pieza
+
+Finalmente seleccionamos la pieza pinchando en el objeto **board-clamp-generic-fusion** que se encuentra en la carpeta **src-board-clamp-generic** y la exportamos a formato STL desde el menú Archivo/Exportar
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/Board-clamp-parametric-05.png)
+
+Ya la tenemos lista para **imprimir**
 
 ## Instrucciones
 
