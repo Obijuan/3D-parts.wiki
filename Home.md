@@ -1,8 +1,8 @@
 ## Mis diseños imprimibles en 3D
 
-| [Llavero/moneda URJC]()   |  |
+|    | [Llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC) |
 |----|-----------------------|
-| [[|width=300px]]   |   [[|width=300px]] 
+|   |   [[|width=300px]] 
 
 | [Alhambra Switch](https://github.com/PCBPrints/Alhambra-switch/wiki)   | [Fijador de placas](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-placas) |
 |----|-----------------------|
