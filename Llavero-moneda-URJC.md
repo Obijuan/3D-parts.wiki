@@ -19,7 +19,10 @@ Llaveros y monedas con el logo de la [Univeridad Rey Juan Carlos de Madrid](http
 | ------------- |-------------|
 | [urjc-logo.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-10-09-urjc-logo/urjc-logo.fcstd) |  Fichero fuente en **FreeCAD 0.17** |
 | [urjc-coin.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-10-09-urjc-logo/stl/urjc-coin.stl) | Moneda URJC. Fichero **STL** |
-| []() |   Fichero **STL** |
+| [urjc-coin-hole.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-10-09-urjc-logo/stl/urjc-coin-hole.stl) | Llavero moneda URJC. Fichero **STL** |
+|  |
+|  |
+
 
 ## Fotos
 
