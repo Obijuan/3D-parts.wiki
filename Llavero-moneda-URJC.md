@@ -8,7 +8,7 @@
 
 Llaveros y monedas con el logo de la [Univeridad Rey Juan Carlos de Madrid](https://www.urjc.es/), para ser impresos en 3D
 
-![]()
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-09-urjc-logo/images/logo-03.png)
 
 ## Características
 
