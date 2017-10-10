@@ -2,9 +2,11 @@
 
 ## Repositorio
 
-[Github repo]()
+[Github repo](https://github.com/Obijuan/3D-parts/tree/master/2017-10-09-urjc-logo)
 
 ## Introducción
+
+Llaveros y monedas con el logo de la [Univeridad Rey Juan Carlos de Madrid](https://www.urjc.es/), para ser impresos en 3D
 
 ![]()
 
