@@ -2,7 +2,7 @@
 
 | [Llavero/moneda URJC]()   |  |
 |----|-----------------------|
-| [[https://github.com/PCBPrints/Alhambra-switch/blob/master/wiki/Alhambra-switch-01.jpg|width=300px]]   |   [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-01.jpg|width=300px]] 
+| [[|width=300px]]   |   [[|width=300px]] 
 
 | [Alhambra Switch](https://github.com/PCBPrints/Alhambra-switch/wiki)   | [Fijador de placas](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-placas) |
 |----|-----------------------|
