@@ -39,7 +39,7 @@ Llaveros y monedas con el logo de la [Univeridad Rey Juan Carlos de Madrid](http
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/universidad-rey-juan-carlos-logo)
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
