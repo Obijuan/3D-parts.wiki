@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-09-urjc-logo/images/logo-01.jpg)
 
 ## Repositorio
 
