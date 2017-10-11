@@ -26,7 +26,7 @@ Llaveros y monedas con el logo de la [Univeridad Rey Juan Carlos de Madrid](http
 
 | [Album de fotos en Google](https://photos.app.goo.gl/AyIa5xJabUqrrthi2)   |           |
 |------------|----------|
-| ![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-09-urjc-logo/images/logo-04.jpg=250x)     
+| ![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-09-urjc-logo/images/logo-04.jpg=250px)     
 
 
 ## Autor
