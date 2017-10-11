@@ -1,6 +1,4 @@
 ## Mis diseños imprimibles en 3D
-<img src="http://url.to/image.png" align="left" height="48" width="48" >
-<a href="url"><img src="https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC" width="48"></a>
 
 |    | [Llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC) |
 |----|-----------------------|
