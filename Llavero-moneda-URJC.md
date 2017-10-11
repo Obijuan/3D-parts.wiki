@@ -43,7 +43,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
-* **10/Octubre/2017**: Añadida la pieza a esta wiki
+* **11/Octubre/2017**: Añadida la pieza a esta wiki
 
 
 
