@@ -47,7 +47,7 @@
 
 | [Carcasa Display 7 segmentos](https://github.com/Obijuan/3D-parts/wiki/Carcasa-para-placa-con-display-7-segmentos) | [Teselación de Penrose P2](https://github.com/Obijuan/3D-parts/wiki/Piezas-para-la-Teselaci%C3%B3n-de-Penrose-P2)       |    
 |------------|----------|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-1.jpg|width=300px]] | [[https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-tiling-2-white.jpg|width=300px]]
+| ![](https://github.com/Obijuan/3D-parts/raw/master/2016-10-05-7seg-box/images/7seg-box-1.jpg) | ![](https://github.com/Obijuan/3D-parts/raw/master/2016-09-07-P2-Penrose-Tilling/images/P2-tiling-2-white.jpg)
 
 
 | [Pinza Robótica porta acreditaciones](https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones)       | [Carcasa para placa FPGA Icestick](https://github.com/Obijuan/3D-parts/wiki/Carcasa-para-placa-FPGA-Icestick)   |    
