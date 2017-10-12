@@ -22,16 +22,16 @@
 
 | [Soporte para Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003)  | [Soporte para Icezum Alhambra](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/wiki)   |
 |----|----|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-01.jpg|width=300px]]   | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-01.jpg|width=300px]]   |
+| ![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/images/Servo-support-01.jpg)   | ![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-01.jpg)  |
 
 
 | [Placa Alhambra-button](https://github.com/PCBPrints/Alhambra-button/wiki)   | [Bolígrafos personalizados](https://github.com/TecnoLab/Objetos-3D/wiki/Bol%C3%ADgrafos-personalizados)   |
 |----|----|
-| [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-01.jpg|width=300px]]   |  [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/pen-1.jpg|width=300px]]  |
+| ![](https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-01.jpg)   |  ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/pen-1.jpg))  |
 
 | [Icosaedro Gigante](https://github.com/TecnoLab/Objetos-3D/wiki/Icosaedro-gigante) |   [Modelo 3D del domo geodésico](https://github.com/TecnoLab/domocraft/wiki)   |
 |------|------|
-| [[https://github.com/Obijuan/3D-parts/raw/master/wiki/icosaedro-foto-02.png|width=300px]] | [[https://github.com/Obijuan/3D-parts/raw/master/wiki/domo-01.png|width=300px]] |
+| ![](https://github.com/Obijuan/3D-parts/raw/master/wiki/icosaedro-foto-02.png) | ![](https://github.com/Obijuan/3D-parts/raw/master/wiki/domo-01.png) |
 
 | [Teselas de Penrose TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Teselas-de-Penrose-Tecnolab) | [Llaveros de TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Llaveros-de-Tecnolab---La-Rueca)  |
 |-----|---|
