@@ -14,11 +14,11 @@
 
 | [Tablero indicador para Servo](https://github.com/Obijuan/3D-parts/wiki/Tablero-indicador-binario-para-Servo)  | [Servo pins para Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Servo-pins-para-Futaba-3003)  |
 |---|---|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-01.jpg|width=300px]]  | [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-04.png|width=300px]]  |
+| ![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-01.jpg) | ![](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/images/Servo-pins-04.png)  |
 
 | [Corazón Personalizable](https://github.com/Obijuan/3D-parts/wiki/Coraz%C3%B3n-para-San-Valentin-personalizable)  | [Puntero para servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Puntero-para-Servo-Futaba-3003)  |
 |---|---|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/images/picture-04.jpg|width=300px]]  | [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-horn-01.jpg|width=300px]]  |
+| ![](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Customized-san-Valentins-heart/images/picture-04.jpg) | ![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/images/Servo-pointer-horn-01.jpg) |
 
 | [Soporte para Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003)  | [Soporte para Icezum Alhambra](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/wiki)   |
 |----|----|
