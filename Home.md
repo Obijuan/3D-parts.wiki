@@ -35,11 +35,11 @@
 
 | [Teselas de Penrose TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Teselas-de-Penrose-Tecnolab) | [Llaveros de TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Llaveros-de-Tecnolab---La-Rueca)  |
 |-----|---|
-| [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca/images/Teselas-penrose-Tecnolab-1.jpg|width=300px]] | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/images/llavero-simple-4.jpg|width=300px]] | 
+| ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca/images/Teselas-penrose-Tecnolab-1.jpg) | ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/images/llavero-simple-4.jpg) | 
 
 | [Tarjeta imprimible Alhambra-led](https://github.com/FPGAwars/alhambra-led/wiki) | [Caja para la teselas P2 de Penrose](https://github.com/Obijuan/3D-parts/wiki/Cajas-para-las-teselas-P2-de-Penrose)  |
 |-----|---|
-| [[https://github.com/Obijuan/3D-parts/raw/master/wiki/alhambra-led-2.png|width=300px]] | [[https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-6.jpg|width=300px]] | 
+| ![](https://github.com/Obijuan/3D-parts/raw/master/wiki/alhambra-led-2.png) | ![](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/Penrose-P2-boxes-6.jpg) | 
 
 | [PCB Led-hola-mundo](https://github.com/Obijuan/3D-parts/wiki/PCB-Led-hola-mundo)  |[Mini porrón](https://github.com/Obijuan/3D-parts/wiki/Mini-porr%C3%B3n) |
 |-----|---|
