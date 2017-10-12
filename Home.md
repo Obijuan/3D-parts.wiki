@@ -2,15 +2,15 @@
 
 |    | [Llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC) |
 |----|-----------------------|
-|   |   [[https://github.com/Obijuan/3D-parts/raw/master/2017-10-09-urjc-logo/images/logo-01.jpg|width=300px]] 
+|   |   ![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-09-urjc-logo/images/logo-01.jpg) 
 
 | [Alhambra Switch](https://github.com/PCBPrints/Alhambra-switch/wiki)   | [Fijador de placas](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-placas) |
 |----|-----------------------|
-| [[https://github.com/PCBPrints/Alhambra-switch/blob/master/wiki/Alhambra-switch-01.jpg|width=300px]]   |   [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-01.jpg|width=300px]]                    |
+| ![](https://github.com/PCBPrints/Alhambra-switch/blob/master/wiki/Alhambra-switch-01.jpg)   |   ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-04-Board-clamp/images/board-clamp-01.jpg)                    |
 
 | [Fijador de esquinas](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-esquinas)    | [Fijador de cables](https://github.com/Obijuan/3D-parts/wiki/Fijador-de-cables-con-chinchetas)  |
 |-----|------|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-01.jpg|width=300px]]    | [[https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-01.jpg|width=300px]]   |
+| ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-07-corner-holder/images/corner-holder-01.jpg)    | ![](https://github.com/Obijuan/3D-parts/raw/master/2017-04-05-wire-holder/images/wire-holder-01.jpg)  |
 
 | [Tablero indicador para Servo](https://github.com/Obijuan/3D-parts/wiki/Tablero-indicador-binario-para-Servo)  | [Servo pins para Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Servo-pins-para-Futaba-3003)  |
 |---|---|
