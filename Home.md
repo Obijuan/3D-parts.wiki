@@ -72,6 +72,7 @@ Los diseños anteriores están publicados [en esta wiki](http://www.iearobotics.
 
 ## Noticias
 
+* **12/Oct/2017**: Llavero con logo de la Universidad Rey Juan Carlos de Madrid
 * **21/Mar/2017**: Servo Pins para Futaba 3003
 * **12/Feb/2017**: Corazón personalizable para San Valentín
 * **01/Feb/2017**: Puntero para Servo Futaba 3003
