@@ -28,7 +28,7 @@ Para aprender a manejar el **módulo draft** de [Freecad](http://www.freecadweb.
 | [Album de fotos en G+](https://plus.google.com/u/0/photos/109138697406392447933/albums/6164594060676212833)          |           |
 |------------|----------|
 | ![](https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-1.png)           | ![](https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-3.png)   | 
-| ![](https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-2.png)         | ![](https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-7.png]]   | 
+| ![](https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-2.png)         | ![](https://raw.githubusercontent.com/Obijuan/3D-parts/master/platonic-solid/images/platonic-solid-7.png)  | 
 
 ## Autor
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
