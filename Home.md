@@ -1,6 +1,6 @@
 ## Mis diseños imprimibles en 3D
 
-|    | [Llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC) |
+| [Moneda Bit](https://github.com/Obijuan/3D-parts/wiki/Monedas-Bit)    | [Llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC) |
 |----|-----------------------|
 |   |   ![](https://github.com/Obijuan/3D-parts/raw/master/2017-10-09-urjc-logo/images/logo-01.jpg) 
 
