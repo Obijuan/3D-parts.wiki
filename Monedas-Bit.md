@@ -29,7 +29,7 @@ Utilizo estas momendas para la simulación de **circuitos digitales** en el tuto
 
 | [Album de fotos en Google](https://photos.app.goo.gl/I5w43dg3OIxlSbnO2)   |           |
 |------------|----------|
-| ![]()  | ![]()  
+| ![](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/images/Monedas-bit-2.jpg)  | ![](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/images/Moneda-bit-3.jpg)  
 
 
 ## Autor
