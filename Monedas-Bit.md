@@ -6,6 +6,9 @@
 
 ## Introducción
 
+Monedas para representar los dos estados de un **bit**: 0 y 1. Se imprimen por separado y opcioalmente se pegan por su base para tener una **moneda de dos caras**, una con el 0 y otra con el 1.
+
+Utilizo estas momendas para la simulación de **circuitos digitales** en el tutorial de [Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 
 
 ## Descargas
