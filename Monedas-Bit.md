@@ -17,10 +17,10 @@ Utilizo estas momendas para la simulación de **circuitos digitales** en el tuto
 | ------------- |-------------|
 | [Bit-1.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/Bit-1.fcstd) | Bit a 1. Fichero fuente en **FreeCAD 0.17** |
 | [Bit-0.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/Bit-0.fcstd) |  Bit a 0. Fichero fuente en **FreeCAD 0.17** |
-| []() | Bit a 1. Fichero **STL** |
-| []() | Bit a 0. Fichero **STL** |
-| []()  | Bit a 1.  Fichero **STEP** |
-| []() | Bit a 0. Fichero **STEP** |
+| [Bit-1-coin.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/stl/Bit-1-coin.stl) | Bit a 1. Fichero **STL** |
+| [Bit-0-coin.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/stl/Bit-0-coin.stl) | Bit a 0. Fichero **STL** |
+| [Bit-1.step](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/step/Bit-1.step)  | Bit a 1.  Fichero **STEP** |
+| [Bit-0.step](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/step/Bit-0.step) | Bit a 0. Fichero **STEP** |
 
 
 ## Fotos
