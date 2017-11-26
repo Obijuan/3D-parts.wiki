@@ -1,8 +1,8 @@
-![]()
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/images/Moneda-bit-1.jpg)
 
 ## Repositorio
 
-[Github repo]()
+[Github repo](https://github.com/Obijuan/3D-parts/tree/master/2017-11-26-Printable-bits)
 
 ## Introducción
 
