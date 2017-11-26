@@ -15,11 +15,12 @@ Utilizo estas momendas para la simulación de **circuitos digitales** en el tuto
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() |  Fichero fuente en **FreeCAD 0.17** |
+| [Bit-1.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/Bit-1.fcstd) |  Fichero fuente en **FreeCAD 0.17** |
+| [Bit-0.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/Bit-0.fcstd) |  Fichero fuente en **FreeCAD 0.17** |
 | []() | Fichero **STL** |
 | []() |  Fichero **STL** |
-| []()  |  Fichero **STL** |
-| []() |
+| []()  |  Fichero **STEP** |
+| []() | Fichero **STEP** |
 
 
 ## Fotos
