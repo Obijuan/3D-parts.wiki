@@ -10,6 +10,8 @@ Monedas para representar los dos estados de un **bit**: 0 y 1. Se imprimen por s
 
 Utilizo estas momendas para la simulación de **circuitos digitales** en el tutorial de [Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 
+![](https://github.com/Obijuan/3D-parts/raw/master/2017-11-26-Printable-bits/images/Bit-animation.gif)
+
 
 ## Descargas
 
