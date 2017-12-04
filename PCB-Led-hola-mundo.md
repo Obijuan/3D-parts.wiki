@@ -27,9 +27,9 @@ La placa está dieñada en [FreeCAD](http://www.freecadweb.org/). En la parte in
 
 | [Album de fotos en G+](https://goo.gl/photos/fY78beWMbkRVQ1nt7)   |           |
 |------------|----------|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-1.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-3.png|width=300px]] |      
-| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-08-1.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-08-2.jpg|width=300px]] |    
-| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-05.jpg|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-06.jpg|width=300px]] |   
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-1.png]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-3.png]] |      
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-08-1.png]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-mounting-08-2.jpg]] |    
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-05.jpg]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-11-printable-led-pcb/images/pcb-led-06.jpg]] |   
 
 ## Instrucciones de montaje
 
