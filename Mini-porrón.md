@@ -24,9 +24,9 @@ Prueba de concepto de un **porrón imprimible** en 3D, de pequeño tamaño. Se m
 
 | [Album de fotos en G+](https://goo.gl/photos/uLdnxAuMbQLUtcmTA)   |           |
 |------------|----------|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/porron-02.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/porron-01.png|width=300px]] |      
-| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/porron-03.jpg|width=300px]]   | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/porron-05.jpg|width=300px]] |
-| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/porron-07.jpg|width=300px]]   | [[|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/porron-02.png]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/porron-01.png]] |      
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/porron-03.jpg]]   | [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/porron-05.jpg]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2016-10-09-mini-porron/images/porron-07.jpg]]   | [[|width=300px]] |
 
 
 ## Autor
