@@ -41,9 +41,9 @@ En este **diagrama explosionado** se pueden ver todas las partes
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://photos.app.goo.gl/CrI9ArH9fqil034b2)   |           |
 |------------|----------|
-| [[]]     | [[]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-1.jpg]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-2.jpg]] |
 
 
 ## Autor
