@@ -45,8 +45,8 @@ En este **diagrama explosionado** se pueden ver todas las partes
 
 | [Album de fotos en Google]()   |           |
 |------------|----------|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/Servo-position-dasboard-01.png]]     | [[]] |
-| [[]]     | [[]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-1.jpg]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-2.jpg]] |
+
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
