@@ -12,7 +12,7 @@ Soporte para fijar los servos de **rotación continua** **SM 4303R** a un tabler
 
 ## Características
 
-El soporte está diseñado con [FreeCAD](https://www.freecadweb.org/) 0.17. El servo se inserta mediante **presión**. La parte interior del soporte está hecha en **cuña**, de forma que a medida que se profundiza las paredes se estrechan, para que quede **perfectamente ajustado**, sin tener que usar tornillos para su fijación 
+El soporte está diseñado con [FreeCAD](https://www.freecadweb.org/) 0.17. El servo se inserta mediante **presión**. No hay que usar tornillos para su fijación 
 
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-3.png)
