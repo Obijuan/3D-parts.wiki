@@ -19,22 +19,16 @@ El soporte está diseñado con [FreeCAD](https://www.freecadweb.org/) 0.17. El s
 ![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-3.png)
 
 
-TODO
+En este diagrama explosionado se pueden ver todas las partes
 
-
-Además, se pueden añadir más piezas para tener el **Servobit completo**:
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-04.png)
+![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-4.png)
 
 |  Pieza  |  Descripción |
 |---------|--------------|
-|  1      |  [Puntero para servo](https://github.com/Obijuan/3D-parts/wiki/Puntero-para-Servo-Futaba-3003) |
-|  2      | Chincheta americana (opcional) |
-|  3      | [Servo pins](https://github.com/Obijuan/3D-parts/wiki/Servo-pins-para-Futaba-3003)
-|  4      | Chincheta de cabeza plana (opcional) |
-|  5      | Tablero indicador impreso |
-|  6      | Servo Futaba 3003 |
-|  7      | [Soporte para Servo](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003) |
+|  1      |  Servo SM-4303R |
+|  2      | Chincheta  |
+|  3      | Soporte impreso en 3D
+|  4      | Corcho |
 
 ## Probando el tablero
 
