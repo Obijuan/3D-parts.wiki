@@ -2,7 +2,7 @@
 
 | []()    | [Soporte Servo SM-430R Vertical](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-SM-430R.-Vertical) |
 |----|-----------------------|
-| ![]()  |   ![]() 
+| ![]()  |   ![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-1.jpg) 
 
 
 | [Moneda Bit](https://github.com/Obijuan/3D-parts/wiki/Monedas-Bit)    | [Llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC) |
