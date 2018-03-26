@@ -36,9 +36,8 @@ En este **diagrama explosionado** se pueden ver todas las partes
 | ------------- |-------------|
 | [SM-S430R-support-inclined.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/SM-S430R-support-inclined.fcstd) | Soporte para servo SM-S4303R . Fichero fuente en **FreeCAD** |
 | [SM-S430R-support-inclined.stl](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/stl/SM-S430R-support-inclined.stl) | Soporte para servo SM-S4303R. Fichero **STL** |
-| [](p) | Soporte para servo SM-S4303R. Formato **STEP** |
-| []() | Ensamblaje. Formato **STEP** |
-
+| [SM-S430R-support-inclined.step](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/step/SM-S430R-support-inclined.step) | Soporte para servo SM-S4303R. Formato **STEP** |
+| [SM-S430R-support-inclined-assembly.step](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/step/SM-S430R-support-inclined-assembly.step) | Ensamblaje. Formato **STEP** |
 
 ## Fotos
 
