@@ -16,7 +16,11 @@ Soporte para fijar los servos de **rotación continua** **SM 4303R** a un tabler
 El soporte está diseñado con [FreeCAD](https://www.freecadweb.org/) 0.17. El servo se inserta mediante **presión**. La parte interior del soporte está hecha en **cuña**, de forma que a medida que se profundiza las paredes se estrechan, para que quede **perfectamente ajustado**, sin tener que usar tornillos para su fijación 
 
 
-![](https://github.com/Obijuan/3D-parts/raw/1aac0d9036bd18e8675b441800f78f2b857b25f2/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-03.png)
+![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-3.png)
+
+
+TODO
+
 
 Además, se pueden añadir más piezas para tener el **Servobit completo**:
 
