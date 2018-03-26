@@ -20,7 +20,7 @@ El soporte está diseñado con [FreeCAD](https://www.freecadweb.org/) 0.17. El s
 
 En este **diagrama explosionado** se pueden ver todas las partes
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-4.png)
+![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-4.png)
 
 |  Pieza  |  Descripción |
 |---------|--------------|
