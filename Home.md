@@ -1,6 +1,6 @@
 ## Mis diseños imprimibles en 3D
 
-| []()    | [Soporte Servo SM-4303R Vertical](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-SM-4303R.-Vertical) |
+| [Soporte Servo SM-S4303R Inclinado](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-SM-S4303R.-Inclinado)    | [Soporte Servo SM-S4303R Vertical](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-SM-4303R.-Vertical) |
 |----|-----------------------|
 | ![]()  |   ![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-1.jpg) 
 
