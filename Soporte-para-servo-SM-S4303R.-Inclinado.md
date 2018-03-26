@@ -56,7 +56,7 @@ En este **diagrama explosionado** se pueden ver todas las partes
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/sm-s4303r-servo-inclined-support)
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
