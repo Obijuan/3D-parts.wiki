@@ -1,6 +1,6 @@
 ## Mis diseños imprimibles en 3D
 
-| []()    | []() |
+| []()    | [Soporte Servo SM-430R Vertical](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-SM-430R.-Vertical) |
 |----|-----------------------|
 | ![]()  |   ![]() 
 
