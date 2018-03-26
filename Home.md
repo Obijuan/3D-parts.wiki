@@ -2,7 +2,7 @@
 
 | [Soporte Servo SM-S4303R Inclinado](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-SM-S4303R.-Inclinado)    | [Soporte Servo SM-S4303R Vertical](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-SM-4303R.-Vertical) |
 |----|-----------------------|
-| ![]()  |   ![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-1.jpg) 
+| ![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-1.jpg)  |   ![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-1.jpg) 
 
 
 | [Moneda Bit](https://github.com/Obijuan/3D-parts/wiki/Monedas-Bit)    | [Llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC) |
