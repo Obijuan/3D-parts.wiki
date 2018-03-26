@@ -13,7 +13,8 @@ Soporte para fijar los servos de **rotación continua** **SM 4303R** a un tabler
 
 ## Características
 
-El tablero está diseñado en [FreeCAD](https://www.freecadweb.org/). Es una pieza que tiene dos taladros para acoplar al Servo Futaba 3003 y unos agujeros pequeños para colocar **chinchetas** opcionales, en las posiciones correspondientes al 0 y al 1
+El soporte está diseñado con [FreeCAD](https://www.freecadweb.org/) 0.17. El servo se inserta mediante **presión**. La parte interior del soporte está hecha en **cuña**, de forma que a medida que se profundiza las paredes se estrechan, para que quede **perfectamente ajustado**, sin tener que usar tornillos para su fijación 
+
 
 ![](https://github.com/Obijuan/3D-parts/raw/1aac0d9036bd18e8675b441800f78f2b857b25f2/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-03.png)
 
