@@ -30,82 +30,23 @@ En este **diagrama explosionado** se pueden ver todas las partes
 |  3      | Soporte impreso en 3D
 |  4      | Corcho |
 
-## Probando el tablero
-
-El tablero se puede probar con [este circuito en icestudio 0.3-rc1](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/test/servobit-test1.ice)
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-test1.png)
-
-
-En esta foto se está probando en una [Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki), a la que se le ha conectado una placa [Alhambra-button](https://github.com/PCBPrints/Alhambra-button/wiki) con un pulsador externo. Cada vez que se apriete el **pulsador**, el servo **cambiará de posición**, alternando entre 0 y 1
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-05.jpg)
-
-## Instrucciones de montaje
-
-Para el montaje del servobit completo, hay que seguir **los siguientes pasos**:
-
-### Paso 1: Componentes necesarios
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-01.jpg)
-
-Será necesario un **Servo Futaba 3003** y las siguientes **piezas impresas**: [tablero](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/stl/servo-position-dashboard.stl), [soporte](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-support/stl/servo-support.stl), [puntero](https://github.com/Obijuan/3D-parts/raw/master/2017-10-21-Servo-pointer-horn/stl/servo-pointer-horn1-2.stl) y [clavijas de agarre](https://github.com/Obijuan/3D-parts/raw/master/2017-02-12-Servo-pins/stl/Servo-pin-2.stl) (servo clips). Opcionalmente dos chinchetas, bien de cabeza plana o americanas
-
-### Paso 2: Colocar el tablero indicador en el servo
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-02.jpg)
-
-Colocar el panel sobre el servo, como se indica en la imagen
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-03.jpg)
-
-Colocar las **clavijas impresas** ([Servo pins](https://github.com/Obijuan/3D-parts/wiki/Servo-pins-para-Futaba-3003)) para amarrar el tablero al servo. 
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-04.jpg)
-
-Simplemente hay que ejercer presión sobre su base hasta que sobresalgan por la parte inferior. Se deberá oir un *clac* cuando entren
-
-### Paso 3: Añadir el soporte del servo
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-05.jpg)
-
-Colocamos el servo encima del soporte y presionamos ligeramente
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-06.jpg)
-
-### Paso 4: Colocar las chinchetas indicadoras (opcional)
-
-Opcionalmente se pueden colocar **chinchetas** para marchas las posiciones 0 y 1. Las chinchetas de **cabeza** plana se colocan en los **agujeros centrales**, pero si son **americanas** (con la cabeza saliente) se colocan en los **agujeros de los extremos** (para que no choquen con el puntero)
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-07.jpg)
-
-### Paso 5: Colocar el puntero
-
-Finalmente **colocamos el punter**o que indica la posición actual del servo. Es necesario que el eje del servo se mueva **en sentido horario hasta el tope**, y en esa posición se coloque el puntero apuntando hacia la derecha, marcando la posición 0
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/servobit-dashboard-mounting-08.jpg)
 
 ## Descargas
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| [Servo-position-dashboard.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/Servo-position-dashboard.fcstd) |  Pieza, ensamblaje y despiece. Fichero fuente en **FreeCAD** |
-| [servo-position-dashboard.stl](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/stl/servo-position-dashboard.stl) | Pieza para imprimir. Fichero **STL** |
-| [servo-position-dashboard.step](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/step/servo-position-dashboard.step) | Pieza. Formato **STEP** |
-| [servo-position-dashboard-assembly.step](https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/step/servo-position-dashboard-assembly.step) | Ensamblaje. Formato **STEP** |
-
-
-## Vídeo
-
-[![Click to see the youtube video](http://img.youtube.com/vi/wZMCaF08eYA/0.jpg)](https://www.youtube.com/watch?v=wZMCaF08eYA)
+| []() |  . Fichero fuente en **FreeCAD** |
+| []() | . Fichero **STL** |
+| [.step]() | Pieza. Formato **STEP** |
+| []() | Ensamblaje. Formato **STEP** |
 
 
 ## Fotos
 
-| [Album de fotos en Google](https://goo.gl/photos/N2GMH4kgggnvaQ5t6)   |           |
+| [Album de fotos en Google]()   |           |
 |------------|----------|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/Servo-position-dasboard-01.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/Servo-position-dasboard-04.png|width=300px]] |
-| [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/Servo-position-dasboard-09.png|width=300px]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/Servo-position-dasboard-10.png|width=300px]] |
+| [[https://github.com/Obijuan/3D-parts/raw/master/2017-03-20-Servo-position-dashboard/images/Servo-position-dasboard-01.png]]     | [[]] |
+| [[]]     | [[]] |
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
@@ -117,11 +58,11 @@ Finalmente **colocamos el punter**o que indica la posición actual del servo. Es
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine](https://www.youmagine.com/designs/servo-binary-position-dashboard)
+* [Pieza en Youmagine]()
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
-* **26/Marzo/2017**: Añadida la pieza a esta wiki
+* **26/Marzo/2018**: Añadida la pieza a esta wiki
 
 
 
