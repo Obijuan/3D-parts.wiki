@@ -38,7 +38,7 @@ En este **diagrama explosionado** se pueden ver todas las partes
 | [sm-S430R-support.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/sm-S430R-support.fcstd) | Soporte para servo SM-S4303R . Fichero fuente en **FreeCAD** |
 | [servo-support-sm-s4303R.stl](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/stl/servo-support-sm-s4303R.stl) | Soporte para servo SM-S4303R. Fichero **STL** |
 | [Servo-SM-4303R-support.step](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/step/Servo-SM-4303R-support.step) | Soporte para servo SM-S4303R. Formato **STEP** |
-| []() | Ensamblaje. Formato **STEP** |
+| [Servo-SM-4303R-support-assembly.step](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/step/Servo-SM-4303R-support-assembly.step) | Ensamblaje. Formato **STEP** |
 
 
 ## Fotos
