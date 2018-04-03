@@ -4,6 +4,9 @@
 |----|-----------------------|
 | ![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-1.jpg)  |   ![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-24-Servo-SM-430R-support/images/servo-support-1.jpg) 
 
+| []()    | [Icebot v0.1](https://github.com/Obijuan/icebot/wiki) |
+|----|-----------------------|
+| ![]()  |   ![](https://raw.githubusercontent.com/Obijuan/icebot/master/wiki/icebot-v0.1/icebot-0_1-01.jpg) 
 
 | [Moneda Bit](https://github.com/Obijuan/3D-parts/wiki/Monedas-Bit)    | [Llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC) |
 |----|-----------------------|
