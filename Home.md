@@ -1,8 +1,8 @@
 ## Mis diseños imprimibles en 3D
 
-| []()    | [Icebot v0.1](https://github.com/Obijuan/icebot/wiki) |
-|----|-----------------------|
-| ![]()  |   ![](https://raw.githubusercontent.com/Obijuan/icebot/master/wiki/icebot-v0.1/icebot-0_1-01.jpg) 
+| [Icebot v0.1](https://github.com/Obijuan/icebot/wiki) |
+|--------------------------|
+| ![](https://raw.githubusercontent.com/Obijuan/icebot/master/wiki/icebot-v0.1/icebot-0_1-01.jpg) 
 
 | [Soporte Servo SM-S4303R Inclinado](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-SM-S4303R.-Inclinado)    | [Soporte Servo SM-S4303R Vertical](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-SM-4303R.-Vertical) |
 |----|-----------------------|
