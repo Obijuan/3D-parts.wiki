@@ -1,5 +1,9 @@
 ## Mis diseños imprimibles en 3D
 
+| [PCBPrint para pulsadores Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)   |
+|---|
+| ![]() |
+
 | [Icebot v0.1](https://github.com/Obijuan/icebot/wiki) |
 |--------------------------|
 | ![](https://raw.githubusercontent.com/Obijuan/icebot/master/wiki/icebot-v0.1/icebot-0_1-01.jpg) 
