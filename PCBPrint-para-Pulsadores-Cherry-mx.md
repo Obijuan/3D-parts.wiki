@@ -42,6 +42,8 @@ Cada vez que se **aprieta el botón** se **enciende el LED0** y se envía la cad
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-11.gif)
 
+En este [vídeo de Youtube](https://www.youtube.com/watch?v=98ZIol9Joa0) lo puedes ver con más calidad
+
 TODO
 
 
