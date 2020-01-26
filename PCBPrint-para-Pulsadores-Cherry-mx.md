@@ -73,11 +73,10 @@ En este [vídeo de Youtube](https://www.youtube.com/watch?v=98ZIol9Joa0) lo pued
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine](https://www.youmagine.com/designs/sm-s4303r-servo-inclined-support)
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
-* **26/Marzo/2018**: Añadida la pieza a esta wiki
+* **26/Enero/2020**: Añadida la pieza a esta wiki
 
 
 
