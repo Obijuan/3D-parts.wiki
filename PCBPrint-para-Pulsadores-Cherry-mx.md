@@ -38,16 +38,11 @@ En la **Alhambra II** cargamos este circuito ([pcbprint-test-01.ice](https://git
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-14.png)
 
-Cada vez que se **aprieta el botón** se **enciende el LED0** y se envía la cadena "1\n" por el **puerto serie** para mostrarlo en un **terminal serie**
+Cada vez que se **aprieta el botón** se **enciende el LED0** y se envía la cadena "1\n" por el **puerto serie** para mostrarlo en un [terminal serie web](https://obijuan.github.io/FPGA-WEB-Serial/WebTerm/index.html)
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-11.gif)
 
 En este [vídeo de Youtube](https://www.youtube.com/watch?v=98ZIol9Joa0) lo puedes ver con más calidad
-
-TODO
-
-
-
 
 ## Descargas
 
