@@ -73,6 +73,7 @@ En este [vídeo de Youtube](https://www.youtube.com/watch?v=98ZIol9Joa0) lo pued
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
+* [Diseño publicado en Prusaprinters.org](https://www.prusaprinters.org/prints/18847-pcbprint-cherry-mx-switch)
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
