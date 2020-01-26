@@ -15,7 +15,7 @@ PCBPrint para pruebas con los pulsadores Cherry-mx. Diseñados especialmente par
 El PCBPrint está diseñado con [FreeCAD](https://www.freecadweb.org/) 0.19
 
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-3.png)
+![](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-04.png)
 
 
 En este **diagrama explosionado** se pueden ver todas las partes
