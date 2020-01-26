@@ -36,7 +36,15 @@ Para probar la PCBprint usamos este **escenario**, en el que hay una placa [Alha
 
 En la **Alhambra II** cargamos este circuito ([pcbprint-test-01.ice](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/icestudio-test/pcbprint-test-01.ice)), hecho con **Icestudio 0.5.1-nightly**:
 
-(Imagen)
+![](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-14.png)
+
+Cada vez que se **aprieta el botón** se **enciende el LED0** y se envía la cadena "1\n" por el **puerto serie** para mostrarlo en un **terminal serie**
+
+![](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-11.gif)
+
+TODO
+
+
 
 
 ## Descargas
