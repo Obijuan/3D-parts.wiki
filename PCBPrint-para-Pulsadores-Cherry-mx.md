@@ -30,8 +30,13 @@ En este **diagrama explosionado** se pueden ver todas las parte
 |  5      | Conector hembra de 3 pines |
 
 ## Pruebas
+Para probar la PCBprint usamos este **escenario**, en el que hay una placa [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki) con la **PCBPrint-Cherry-mx** conectada al **pin D0**
 
-(TODO)
+![](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-12.png)
+
+En la **Alhambra II** cargamos este circuito ([pcbprint-test-01.ice](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/icestudio-test/pcbprint-test-01.ice)), hecho con **Icestudio 0.5.1-nightly**:
+
+(Imagen)
 
 
 ## Descargas
