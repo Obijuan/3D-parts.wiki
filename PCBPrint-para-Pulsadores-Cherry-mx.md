@@ -39,6 +39,7 @@ En este **diagrama explosionado** se pueden ver todas las parte
 | [pcbprint-cherry-mx.step](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/step/pcbprint-cherry-mx.step) | PCBPrint + Cherry + Capuchón + conector. Ensamblaje. Formato **STEP** |
 | [keycap.FCStd](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/keycap.FCStd) | Capuchón de tecla. Fichero fuente en **FreeCAD** |
 | [pcbprint_cherry.stl](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/stl/pcbprint_cherry.stl) | Capuchón de Tecla. Fichero **STL** |
+| [pcbprint-test-01.ice](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/icestudio-test/pcbprint-test-01.ice) | Circuito de pruebas para icestudio (0.5.1 Nightly) |
 
 ## Fotos
 
