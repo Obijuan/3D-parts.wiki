@@ -57,7 +57,7 @@ En este [vídeo de Youtube](https://www.youtube.com/watch?v=98ZIol9Joa0) lo pued
 
 ## Fotos
 
-| [Album de fotos](https://photos.app.goo.gl/tmHXMQYNKXa58xVw7)   |           |
+| [Album de fotos (Google fotos)](https://photos.app.goo.gl/tmHXMQYNKXa58xVw7)   |           |
 |------------|----------|
 | [[https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-06.png]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-07.png]] |
 | [[https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-08.png]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-09.png]] |
