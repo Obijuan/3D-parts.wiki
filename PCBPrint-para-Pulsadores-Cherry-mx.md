@@ -8,11 +8,11 @@
 
 PCBPrint para pruebas con los pulsadores Cherry-mx. Diseñados especialmente para conectarse fácilmente a la tarjeta de desarrollo con FPGA [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-2.jpg)
+![](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-03.png)
 
 ## Características
 
-El soporte está diseñado con [FreeCAD](https://www.freecadweb.org/) 0.17. El servo se inserta mediante **presión**. No hay que usar tornillos para su fijación 
+El PCBPrint está diseñado con [FreeCAD](https://www.freecadweb.org/) 0.19
 
 
 ![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-3.png)
