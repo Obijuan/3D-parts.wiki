@@ -29,6 +29,10 @@ En este **diagrama explosionado** se pueden ver todas las parte
 |  4      | Conector de 3 pines acodado |
 |  5      | Conector hembra de 3 pines |
 
+## Pruebas
+
+(TODO)
+
 
 ## Descargas
 
