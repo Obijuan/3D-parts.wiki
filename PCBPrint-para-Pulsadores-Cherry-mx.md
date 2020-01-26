@@ -34,10 +34,11 @@ En este **diagrama explosionado** se pueden ver todas las parte
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| [SM-S430R-support-inclined.fcstd](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/SM-S430R-support-inclined.fcstd) | Soporte para servo SM-S4303R . Fichero fuente en **FreeCAD** |
-| [SM-S430R-support-inclined.stl](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/stl/SM-S430R-support-inclined.stl) | Soporte para servo SM-S4303R. Fichero **STL** |
-| [SM-S430R-support-inclined.step](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/step/SM-S430R-support-inclined.step) | Soporte para servo SM-S4303R. Formato **STEP** |
-| [SM-S430R-support-inclined-assembly.step](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/step/SM-S430R-support-inclined-assembly.step) | Ensamblaje. Formato **STEP** |
+| [pcbprint-cherry-mx.FCStd](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/pcbprint-cherry-mx.FCStd) | PCBPrint Cherry-mx . Fichero fuente en **FreeCAD** |
+| [pcbprint_cherry.stl](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/stl/pcbprint_cherry.stl) | PCBPrint Cherry-mx. Fichero **STL** |
+| [pcbprint-cherry-mx.step](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/step/pcbprint-cherry-mx.step) | PCBPrint + Cherry + Capuchón + conector. Ensamblaje. Formato **STEP** |
+| [keycap.FCStd](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/keycap.FCStd) | Capuchón de tecla. Fichero fuente en **FreeCAD** |
+| [pcbprint_cherry.stl](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/stl/pcbprint_cherry.stl) | Capuchón de Tecla. Fichero **STL** |
 
 ## Fotos
 
