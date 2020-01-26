@@ -18,16 +18,16 @@ El PCBPrint está diseñado con [FreeCAD](https://www.freecadweb.org/) 0.19
 ![](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-04.png)
 
 
-En este **diagrama explosionado** se pueden ver todas las partes
-
-![](https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-4.png)
+En este **diagrama explosionado** se pueden ver todas las parte
+![](https://github.com/Obijuan/3D-parts/raw/master/2020-01-08-cherry-buttons/images/pcbprint-cherry-05.png)
 
 |  Pieza  |  Descripción |
 |---------|--------------|
-|  1      |  Servo SM-4303R |
-|  2      | Chincheta  |
-|  3      | Soporte impreso en 3D
-|  4      | Corcho |
+|  1      | Capuchón de la tecla (keycap) |
+|  2      | Pulsador cherry-mx  |
+|  3      | PCB imprimible |
+|  4      | Conector de 3 pines acodado |
+|  5      | Conector hembra de 3 pines |
 
 
 ## Descargas
